@@ -259,3 +259,11 @@ El número de versión y la fecha de última actualización se modifican en el m
 - **Verificación.** El autor registra las ejecuciones y la cobertura; el revisor contrasta aserciones, aislamiento, mensajes de fallo y trazabilidad; Alex o el integrador designado comprueba la suite y aprobación antes del merge. Cada integrante conserva sus propios ciclos y su ensayo de defecto.
 
 Fundamento: guía práctica y referencia rápida S12 (apartados 7 a 12); Beck (2002, caps. 17, 27 y 32); Flores y Vazquez (2012, tablas 2 y 3); SWEBOK v4.0 (KA 5, §§ 3.2.1 y 4). Herramienta: [documentación de Node.js](https://nodejs.org/download/release/v24.11.1/docs/api/test.html#collecting-code-coverage). Los resultados de la rama y los del tronco se registran por separado.
+
+## 14. Configuración y secretos (S14, factor III)
+
+La plantilla `.env.example` declara las variables de despliegue y ejemplos inofensivos. La aplicación lee variables independientes de `process.env`; el archivo de plantilla no se carga automáticamente. Los archivos `.env` y `.env.*` locales se excluyen de Git, salvo `.env.example`.
+
+Los valores obligatorios se validan antes de arrancar. Un error de configuración identifica la variable, nunca imprime su valor. No se incorporan secretos al código, imagen, argumentos de construcción o logs. Si aparece una credencial expuesta, se revoca o rota en el servicio emisor; retirarla del archivo no basta. El autor registra la actuación sin copiar el secreto y el revisor comprueba plantilla, exclusiones y diferencias antes de integrar.
+
+Fuente: Wiggins (2017), factor III; guía S14, política de configuración y secretos.
