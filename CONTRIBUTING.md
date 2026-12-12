@@ -4,9 +4,11 @@
 
 | Control documental | Registro |
 |---|---|
-| Versión de la guía | 1.0 — revisión para integración |
-| Última actualización | 10 de noviembre de 2026 |
-| Fecha de aprobación | Pendiente de aprobación en el PR |
+| Versión de la guía | 1.1 — revisión para integración |
+| Última actualización | 11 de diciembre de 2026 |
+| Última versión aprobada | 1.0, aprobada por Oscar Fabian Choque Palza en el [PR #49](https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/pull/49#pullrequestreview-5851806220) |
+| Fecha de aprobación de la versión 1.0 | 10 de noviembre de 2026, 19:43 (America/Lima) |
+| Aprobación de la versión 1.1 | Se registra al aprobar este cambio mediante PR |
 | Instancia de aprobación | Equipo Nexo, bajo coordinación de Oscar Fabian Choque Palza |
 | Repositorio | [Alex-Jeanpier-Chata/is-2026-nexo](https://github.com/Alex-Jeanpier-Chata/is-2026-nexo) |
 
@@ -152,7 +154,13 @@ No se declara como obligatorio un control automático que todavía no esté impl
 
 **D-02. Versiones controladas.** Las dependencias directas nuevas se incorporan con versión exacta. Una declaración anterior distinta se ajusta mediante un cambio específico, revisado, sin añadir modificaciones ajenas a otros PR.
 
-**D-03. Incorporación responsable.** Toda dependencia nueva requiere un PR que responda: **para qué sirve y qué reutiliza, qué licencia tiene y quién la mantiene**. Se consideran alternativas existentes y riesgos conocidos.
+**D-03. Incorporación responsable.** Toda dependencia nueva requiere un PR que responda las tres preguntas de la práctica S11:
+
+1. ¿Qué problema resuelve y por qué las bibliotecas estándar o las dependencias existentes no lo cubren? Indicar qué funcionalidad se reutiliza y las alternativas consideradas.
+2. ¿Qué impacto tiene en el tamaño, rendimiento y mantenibilidad del árbol de dependencias, incluidas las transitivas? Indicar cómo se comprobó el impacto y los riesgos conocidos.
+3. ¿Qué licencia tiene, quién la mantiene y cuál es su actividad de mantenimiento? Enlazar las fuentes consultadas e indicar la fecha de evaluación.
+
+El revisor comprueba las respuestas y sus evidencias antes de aprobar. No se presume que una dependencia está justificada solo porque la instalación o las pruebas terminan correctamente.
 
 **D-04. Actualización y retiro.** Los cambios de versiones o eliminación de dependencias se justifican y se comprueba su impacto antes de integrarlos.
 
