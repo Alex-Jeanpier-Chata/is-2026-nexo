@@ -1,4 +1,5 @@
 const mysql = require('mysql2/promise');
+const registrar = require('../src/backend/eventos')();
 
 async function migrar() {
   if (!process.env.MYSQL_URL) throw new Error('MYSQL_URL es obligatoria.');
@@ -8,13 +9,13 @@ async function migrar() {
       referencia CHAR(36) PRIMARY KEY,
       contenido JSON NOT NULL
     )`);
-    console.log('Esquema de pedidos temporales disponible.');
+    registrar('esquema_disponible');
   } finally {
     await pool.end();
   }
 }
 
 migrar().catch(() => {
-  console.error('No se pudo preparar el esquema de pedidos temporales.');
+  registrar('migracion_fallida', { nivel: 'error' });
   process.exitCode = 1;
 });

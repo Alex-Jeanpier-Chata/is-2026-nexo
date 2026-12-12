@@ -267,3 +267,13 @@ La plantilla `.env.example` declara las variables de despliegue y ejemplos inofe
 Los valores obligatorios se validan antes de arrancar. Un error de configuración identifica la variable, nunca imprime su valor. No se incorporan secretos al código, imagen, argumentos de construcción o logs. Si aparece una credencial expuesta, se revoca o rota en el servicio emisor; retirarla del archivo no basta. El autor registra la actuación sin copiar el secreto y el revisor comprueba plantilla, exclusiones y diferencias antes de integrar.
 
 Fuente: Wiggins (2017), factor III; guía S14, política de configuración y secretos.
+
+## 15. Estado, eventos y errores (S14)
+
+Los pedidos de producción se guardan en MySQL, identificado por `MYSQL_URL`. El adaptador en memoria pertenece exclusivamente a las pruebas. El esquema se prepara con `npm run db:migrate`, como proceso administrativo separado, usando la misma versión que la API.
+
+Los eventos operativos se escriben como JSON en stdout o stderr, mediante `eventos.js`. No se crean archivos de logs. Los registros admiten fecha, nivel, evento, código y puerto; excluyen cuerpos HTTP, credenciales, cadenas de conexión y detalles SQL. El entorno captura y conserva estos flujos.
+
+Un fallo se propaga con contexto; no se convierte en una respuesta de éxito ni se oculta con un catch vacío. El límite HTTP registra el evento y devuelve una respuesta genérica ante errores inesperados. Los errores de arranque y migración terminan con código distinto de cero. SIGTERM y SIGINT detienen la escucha, esperan solicitudes en curso y cierran el pool; el cierre forzado queda limitado a diez segundos.
+
+El autor prueba el camino de error y el revisor comprueba el resultado observable y los registros. Fuentes: Wiggins (2017), factores IV, VI, IX y XI; Martin (2008), cap. 7; SWEBOK v4.0, KA 4, § 4.5; guía S14.
