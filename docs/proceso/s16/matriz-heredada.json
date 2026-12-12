@@ -1,0 +1,1193 @@
+{
+  "fuente": "HELA_Especificacion_del_Sistema_v1.0_Oficial.pdf, Anexo C, tabla 60, páginas 67–71",
+  "url": "https://drive.google.com/file/d/1u85MurFS3QOpN4VTmAZT3XOOpwC7Mtz2/view",
+  "criterio": "Una fila por RF, en el orden original; identificadores CU y DP de dos dígitos, sin números de página contiguos.",
+  "filas": [
+    {
+      "requisito": "RF-ACC-01",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": [
+        "DP-07",
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-ACC-02",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-ACC-03",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-ACC-04",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-ACC-05",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-ACC-06",
+      "casosUso": [
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-ACC-07",
+      "casosUso": [
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-ACC-08",
+      "casosUso": [
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-ACC-09",
+      "casosUso": [
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-ACC-10",
+      "casosUso": [
+        "CU-01",
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07",
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-SAA-01",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-SAA-02",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-SAA-03",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-SAA-04",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-SAA-05",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-SAA-06",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-RES-01",
+      "casosUso": [
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-RES-02",
+      "casosUso": [
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-RES-03",
+      "casosUso": [
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-RES-04",
+      "casosUso": [
+        "CU-02",
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-RES-05",
+      "casosUso": [
+        "CU-03",
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-RES-06",
+      "casosUso": [
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-01",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-02",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-03",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-04",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-05",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-06",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-07",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-08",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-09",
+      "casosUso": [
+        "CU-05"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-10",
+      "casosUso": [
+        "CU-05"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-11",
+      "casosUso": [
+        "CU-05"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-12",
+      "casosUso": [
+        "CU-05"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-13",
+      "casosUso": [
+        "CU-06"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-14",
+      "casosUso": [
+        "CU-06"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-CAT-15",
+      "casosUso": [
+        "CU-06"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-MES-01",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-MES-02",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-MES-03",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-MES-04",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-MES-05",
+      "casosUso": [
+        "CU-07",
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-MES-06",
+      "casosUso": [
+        "CU-07",
+        "CU-15"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-MES-07",
+      "casosUso": [
+        "CU-13"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-MES-08",
+      "casosUso": [
+        "CU-13"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-MES-09",
+      "casosUso": [
+        "CU-12"
+      ],
+      "procesos": [
+        "DP-03",
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-MES-10",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-PED-01",
+      "casosUso": [
+        "CU-09"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-PED-02",
+      "casosUso": [
+        "CU-08"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-PED-03",
+      "casosUso": [
+        "CU-08"
+      ],
+      "procesos": [
+        "DP-01"
+      ]
+    },
+    {
+      "requisito": "RF-PED-04",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-01",
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-PED-05",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-PED-06",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-PED-07",
+      "casosUso": [
+        "CU-29"
+      ],
+      "procesos": [
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-PED-08",
+      "casosUso": [
+        "CU-29"
+      ],
+      "procesos": [
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-PED-09",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-PED-10",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-PED-11",
+      "casosUso": [
+        "CU-08",
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-01",
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-PED-12",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-PED-13",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-COM-01",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-COM-02",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-COM-03",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-COM-04",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-COM-05",
+      "casosUso": [
+        "CU-11",
+        "CU-22"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-COM-06",
+      "casosUso": [
+        "CU-29",
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-01",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-02",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-03",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-04",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-05",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-06",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-07",
+      "casosUso": [
+        "CU-15"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-08",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-09",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-10",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-11",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-12",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-13",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-14",
+      "casosUso": [
+        "CU-18"
+      ],
+      "procesos": [
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-CAJ-15",
+      "casosUso": [
+        "CU-18"
+      ],
+      "procesos": [
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-01",
+      "casosUso": [
+        "CU-19"
+      ],
+      "procesos": [
+        "DP-03"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-02",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-03",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-04",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-05",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-06",
+      "casosUso": [
+        "CU-19",
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-03",
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-07",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-08",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-09",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-10",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-11",
+      "casosUso": [
+        "CU-21"
+      ],
+      "procesos": [
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-12",
+      "casosUso": [
+        "CU-20",
+        "CU-21"
+      ],
+      "procesos": [
+        "DP-04",
+        "DP-06"
+      ]
+    },
+    {
+      "requisito": "RF-DOC-13",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-INV-01",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-02",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-03",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-04",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-05",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-06",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-07",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-08",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-09",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-10",
+      "casosUso": [
+        "CU-24",
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-11",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-INV-12",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-06",
+        "DP-08"
+      ]
+    },
+    {
+      "requisito": "RF-REP-01",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-02",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-03",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-04",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-05",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-06",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-07",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-08",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-09",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": [
+        "DP-05",
+        "DP-06",
+        "DP-07",
+        "DP-08",
+        "DP-09"
+      ]
+    },
+    {
+      "requisito": "RF-REP-10",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-11",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-12",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-REP-13",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": []
+    },
+    {
+      "requisito": "RF-CON-01",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CON-02",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CON-03",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CON-04",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CON-05",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CON-06",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-CON-07",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-IMP-01",
+      "casosUso": [
+        "CU-11",
+        "CU-15",
+        "CU-19",
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-03",
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-IMP-02",
+      "casosUso": [
+        "CU-11",
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-07"
+      ]
+    },
+    {
+      "requisito": "RF-IMP-03",
+      "casosUso": [
+        "CU-11",
+        "CU-22"
+      ],
+      "procesos": [
+        "DP-02"
+      ]
+    },
+    {
+      "requisito": "RF-IMP-04",
+      "casosUso": [
+        "CU-22"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-03",
+        "DP-04"
+      ]
+    },
+    {
+      "requisito": "RF-IMP-05",
+      "casosUso": [
+        "CU-22",
+        "CU-26"
+      ],
+      "procesos": [
+        "DP-06"
+      ]
+    }
+  ]
+}

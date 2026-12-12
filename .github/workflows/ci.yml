@@ -1,20 +1,25 @@
-name: HELA - construccion y contrato
+name: HELA - construccion y entrega
 on:
   push:
     branches: [develop, main]
   pull_request:
     branches: [develop, main]
-permissions:
-  contents: read
+permissions: {}
 defaults:
   run:
     shell: bash
+env:
+  IMAGE: ghcr.io/alex-jeanpier-chata/is-2026-nexo/hela-api
 jobs:
   build-and-test:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
+    permissions:
+      contents: read
     env:
       NODE_ENV: test
+    outputs:
+      image-id: ${{ steps.identity.outputs.image-id }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -29,23 +34,144 @@ jobs:
         run: |
           mkdir -p evidencias-ci
           npm run build | tee evidencias-ci/construccion.txt
-      - name: Ejecutar suite completa
-        run: npm test | tee evidencias-ci/pruebas.txt
-      - name: Validar OpenAPI
-        run: npm run validate:contract | tee evidencias-ci/contrato.txt
-      - name: Probar respuestas HTTP contra el contrato
-        run: npm run test:contract | tee evidencias-ci/pruebas-contrato.txt
-      - name: Construir imagen sin publicar
-        run: docker build --tag "hela-ci:${GITHUB_SHA}" .
-      - name: Generar matriz de conformidad
-        run: npm run matrix:contract
-      - name: Conservar resultados
+      - name: Suite completa y cobertura por archivo
+        run: npm run test:coverage | tee evidencias-ci/pruebas-cobertura.txt
+      - name: Validar OpenAPI y probar contrato HTTP
+        run: |
+          npm run validate:contract | tee evidencias-ci/contrato.txt
+          npm run test:contract | tee evidencias-ci/pruebas-contrato.txt
+      - name: Analisis estatico y duplicacion
+        run: npm run quality | tee evidencias-ci/calidad.txt
+      - name: Generar matrices de conformidad y auditoria
+        run: |
+          npm run matrix:contract
+          npm run audit:configuration
+      - name: Construir una sola imagen
+        run: |
+          docker build --label "org.opencontainers.image.revision=$GITHUB_SHA" --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" --tag "$IMAGE:$GITHUB_SHA" .
+      - name: Probar la imagen construida con MySQL y HTTP
+        run: bash scripts/verificar-imagen.sh "$IMAGE:$GITHUB_SHA" evidencias-ci/imagen | tee evidencias-ci/imagen-smoke.txt
+      - name: Registrar identidad
+        id: identity
+        run: |
+          id=$(docker image inspect --format '{{.Id}}' "$IMAGE:$GITHUB_SHA")
+          echo "image-id=$id" >> "$GITHUB_OUTPUT"
+          printf '%s\n' "$id" > evidencias-ci/image-id.txt
+      - name: Preparar el mismo artefacto para publicacion
+        if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
+        run: |
+          mkdir artefacto-imagen
+          docker save "$IMAGE:$GITHUB_SHA" | gzip > artefacto-imagen/imagen.tar.gz
+          cp evidencias-ci/image-id.txt artefacto-imagen/
+          cd artefacto-imagen
+          sha256sum imagen.tar.gz > SHA256SUMS
+      - name: Conservar imagen probada
+        if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: imagen-probada-${{ github.run_id }}
+          path: artefacto-imagen/
+          compression-level: 0
+          retention-days: 7
+      - name: Conservar resultados de validacion
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: s15-ci-${{ github.run_id }}
+          name: s16-ci-${{ github.run_id }}
           path: |
             evidencias-ci/
-            docs/proceso/s15/matriz-conformidad.json
-            docs/proceso/s15/matriz-conformidad.md
+            docs/proceso/s15/matriz-conformidad.*
+            docs/proceso/s16/auditoria.*
           retention-days: 30
+
+  publish-image:
+    needs: build-and-test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      packages: write
+    outputs:
+      image-ref: ${{ steps.publish.outputs.image-ref }}
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: imagen-probada-${{ github.run_id }}
+          path: artefacto-imagen
+      - name: Verificar y cargar el artefacto probado
+        env:
+          EXPECTED_ID: ${{ needs.build-and-test.outputs.image-id }}
+        run: |
+          cd artefacto-imagen
+          sha256sum --check SHA256SUMS
+          gzip -dc imagen.tar.gz | docker load
+          test "$(docker image inspect --format '{{.Id}}' "$IMAGE:$GITHUB_SHA")" = "$EXPECTED_ID"
+          test "$(cat image-id.txt)" = "$EXPECTED_ID"
+      - name: Autenticar con credencial temporal
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: Publicar sin reconstruir
+        id: publish
+        run: |
+          docker push "$IMAGE:$GITHUB_SHA"
+          ref=$(docker image inspect --format '{{index .RepoDigests 0}}' "$IMAGE:$GITHUB_SHA")
+          test -n "$ref"
+          echo "image-ref=$ref" >> "$GITHUB_OUTPUT"
+      - name: Cerrar sesion del registro
+        if: always()
+        run: docker logout ghcr.io
+
+  deploy-verification:
+    needs: [build-and-test, publish-image]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    concurrency:
+      group: hela-entorno-verificacion
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      packages: read
+    env:
+      IMAGE_REF: ${{ needs.publish-image.outputs.image-ref }}
+      EXPECTED_ID: ${{ needs.build-and-test.outputs.image-id }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Registrar inicio del despliegue
+        run: |
+          mkdir -p evidencias-despliegue
+          date -u +%FT%TZ > evidencias-despliegue/inicio.txt
+      - name: Autenticar para descargar
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: Descargar por digest y comprobar identidad y revision
+        run: |
+          docker pull "$IMAGE_REF"
+          test "$(docker image inspect --format '{{.Id}}' "$IMAGE_REF")" = "$EXPECTED_ID"
+          test "$(docker image inspect --format '{{index .Config.Labels "org.opencontainers.image.revision"}}' "$IMAGE_REF")" = "$GITHUB_SHA"
+          printf '%s\n' "$IMAGE_REF" > evidencias-despliegue/imagen-digest.txt
+          printf '%s\n' "$EXPECTED_ID" > evidencias-despliegue/image-id.txt
+      - name: Desplegar y ejecutar prueba de humo sobre la imagen descargada
+        id: smoke
+        run: |
+          bash scripts/verificar-imagen.sh "$IMAGE_REF" evidencias-despliegue | tee evidencias-despliegue/smoke.txt
+          date -u +%FT%TZ > evidencias-despliegue/smoke-verde.txt
+      - name: Registrar resultado y trazabilidad
+        if: always()
+        env:
+          SMOKE_RESULT: ${{ steps.smoke.outcome }}
+        run: node scripts/registrar-despliegue.js
+      - name: Conservar evidencia del destino
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: s16-despliegue-${{ github.run_id }}
+          path: evidencias-despliegue/
+          retention-days: 30
+      - name: Cerrar sesion del registro
+        if: always()
+        run: docker logout ghcr.io
