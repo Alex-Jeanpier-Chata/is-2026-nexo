@@ -4,9 +4,11 @@
 
 | Control documental | Registro |
 |---|---|
-| Versión de la guía | 1.0 — revisión para integración |
-| Última actualización | 10 de noviembre de 2026 |
-| Fecha de aprobación | Pendiente de aprobación en el PR |
+| Versión de la guía | 1.1 — revisión para integración |
+| Última actualización | 11 de diciembre de 2026 |
+| Última versión aprobada | 1.0, aprobada por Oscar Fabian Choque Palza en el [PR #49](https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/pull/49#pullrequestreview-5851806220) |
+| Fecha de aprobación de la versión 1.0 | 10 de noviembre de 2026, 19:43 (America/Lima) |
+| Aprobación de la versión 1.1 | Se registra al aprobar este cambio mediante PR |
 | Instancia de aprobación | Equipo Nexo, bajo coordinación de Oscar Fabian Choque Palza |
 | Repositorio | [Alex-Jeanpier-Chata/is-2026-nexo](https://github.com/Alex-Jeanpier-Chata/is-2026-nexo) |
 
