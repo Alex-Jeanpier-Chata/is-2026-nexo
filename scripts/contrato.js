@@ -1,7 +1,7 @@
 const path = require('node:path');
 const SwaggerParser = require('@apidevtools/swagger-parser');
 
-const RUTA_CONTRATO = path.resolve(__dirname, '../docs/contratos/hela-openapi-v0.2.1.yaml');
+const RUTA_CONTRATO = path.resolve(__dirname, '../docs/contratos/hela-openapi-v0.2.2.yaml');
 const METODOS = new Set(['get', 'post', 'put', 'patch', 'delete', 'head', 'options', 'trace']);
 
 function listarOperaciones(documento) {
