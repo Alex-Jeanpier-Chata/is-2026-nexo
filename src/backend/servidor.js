@@ -5,12 +5,17 @@ const Servicio = require('./modulos/carta-qr/servicio');
 const Controlador = require('./modulos/carta-qr/controlador');
 const RepositorioMysql = require('./modulos/carta-qr/repositorio-mysql');
 const crearRutasCartaQr = require('./modulos/carta-qr/rutas');
+const crearRegistrador = require('./eventos');
+const crearManejadorErrores = require('./errores');
+const configurarApagado = require('./apagado');
+const registrar = crearRegistrador();
 
 function crearApp({ repositorio, vigenciaMinutos }) {
   const app = express();
   const servicio = new Servicio(repositorio, vigenciaMinutos);
   app.use(express.json());
   app.use(crearRutasCartaQr(new Controlador(servicio)));
+  app.use(crearManejadorErrores(registrar));
   return app;
 }
 
@@ -21,9 +26,12 @@ async function iniciar() {
   try {
     await pool.execute('SELECT 1');
     const app = crearApp({ repositorio: new RepositorioMysql(pool), vigenciaMinutos });
-    app.listen(puerto, '0.0.0.0', () => {
-      console.log(`HELA API disponible en el puerto ${puerto}`);
+    const servidor = await new Promise((resolve, reject) => {
+      const instancia = app.listen(puerto, '0.0.0.0', () => resolve(instancia));
+      instancia.once('error', reject);
     });
+    configurarApagado(servidor, pool, registrar);
+    registrar('servidor_iniciado', { puerto });
   } catch (error) {
     await pool.end();
     throw error;
@@ -32,7 +40,7 @@ async function iniciar() {
 
 if (require.main === module) {
   iniciar().catch(() => {
-    console.error('No se pudo iniciar HELA. Revise la configuración y MySQL.');
+    registrar('arranque_fallido', { nivel: 'error', codigo: 'CONFIGURACION_O_MYSQL' });
     process.exitCode = 1;
   });
 }
