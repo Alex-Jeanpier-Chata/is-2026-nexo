@@ -98,7 +98,7 @@ class PedidoTemporalServicio {
       datos.items.length === 0;
   }
 
-  crearPedidoTemporal(codigoQr, datos) {
+  async crearPedidoTemporal(codigoQr, datos) {
     this.validarPedido(datos);
 
     const venceEn = calcularVencimiento(Date.now(), this.vigenciaMinutos);
@@ -111,7 +111,7 @@ class PedidoTemporalServicio {
       items: structuredClone(datos.items)
     };
 
-    this.repositorio.guardar({
+    await this.repositorio.guardar({
       ...pedidoTemporal,
       codigoQr,
       observacion: datos.observacion ?? null

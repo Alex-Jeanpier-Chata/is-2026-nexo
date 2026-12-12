@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const Servicio = require('../src/backend/modulos/carta-qr/servicio');
-const Repositorio = require('../src/backend/modulos/carta-qr/repositorio');
+const Repositorio = require('./soporte/repositorio-memoria');
 const Controlador = require('../src/backend/modulos/carta-qr/controlador');
 
 const PRODUCTO = '11111111-1111-4111-8111-111111111111';
@@ -21,9 +21,9 @@ for (const vigencia of [undefined, 0, -1, 1.5, '2', NaN, Infinity]) {
 }
 
 for (const datos of [null, [], 'pedido', {}, { items: {} }, { items: [] }]) {
-  test(`CU-06: rechaza estructura ${JSON.stringify(datos)}`, () => {
+  test(`CU-06: rechaza estructura ${JSON.stringify(datos)}`, async () => {
     const { servicio, guardados } = crearServicio();
-    assert.throws(() => servicio.crearPedidoTemporal('QR', datos), {
+    await assert.rejects(servicio.crearPedidoTemporal('QR', datos), {
       codigo: 'PEDIDO_INVALIDO'
     });
     assert.equal(guardados.length, 0);
@@ -76,7 +76,7 @@ test('CU-06: acepta las propiedades opcionales de opciones según OpenAPI', () =
   assert.doesNotThrow(() => servicio.validarPedido(pedido));
 });
 
-test('CU-06: conserva la entrada y separa respuesta, entrada y registro guardado', () => {
+test('CU-06: conserva la entrada y separa respuesta, entrada y registro guardado', async () => {
   const { servicio, guardados } = crearServicio();
   const pedido = pedidoValido();
   pedido.mesaId = MESA;
@@ -84,7 +84,7 @@ test('CU-06: conserva la entrada y separa respuesta, entrada y registro guardado
   pedido.items[0].opciones = [{ nombre: 'Tamaño', valor: 'Grande' }];
   const original = structuredClone(pedido);
   const antes = Date.now();
-  const respuesta = servicio.crearPedidoTemporal('QR-PRUEBA', pedido);
+  const respuesta = await servicio.crearPedidoTemporal('QR-PRUEBA', pedido);
   const despues = Date.now();
 
   assert.deepEqual(pedido, original);
@@ -122,11 +122,11 @@ test('repositorio: guardar y buscar entregan copias independientes', () => {
   assert.equal(repositorio.buscarPorReferencia('R1').items[0].cantidad, 1);
 });
 
-test('controlador: propaga errores inesperados sin convertirlos en un error de pedido', () => {
+test('controlador: propaga errores inesperados sin convertirlos en un error de pedido', async () => {
   const fallo = new Error('Almacenamiento no disponible');
   const controlador = new Controlador({ crearPedidoTemporal: () => { throw fallo; } });
   let propagado;
-  controlador.crearPedidoTemporal({ params: { codigoQr: 'QR' }, body: pedidoValido() }, {
+  await controlador.crearPedidoTemporal({ params: { codigoQr: 'QR' }, body: pedidoValido() }, {
     status: () => assert.fail('No debe responder 400 ante un fallo de infraestructura')
   }, (error) => { propagado = error; });
   assert.equal(propagado, fallo);
