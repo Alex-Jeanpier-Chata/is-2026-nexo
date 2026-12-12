@@ -15,11 +15,11 @@ test at test\vencimiento.test.js:10:1
 ✖ vencimiento: respeta otros minutos, fecha y cambio de día (1.7211ms)
   AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
   + actual - expected
-  
+
   + '2026-12-11T12:01:00.000Z'
   - '2027-01-01T00:01:30.000Z'
         ^
-  
+
       at TestContext.<anonymous> (C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\vencimiento.test.js:12:10)
       at Test.runInAsyncScope (node:async_hooks:214:14)
       at Test.run (node:internal/test_runner/test:1106:25)
