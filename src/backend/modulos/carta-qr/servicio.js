@@ -1,6 +1,7 @@
 
 const { randomUUID } = require('node:crypto');
 const calcularVencimiento = require('./calcular-vencimiento');
+const normalizarItems = require('./normalizar-items');
 
 const LIMITE_CARACTERES_OBSERVACION = 500;
 
@@ -108,7 +109,7 @@ class PedidoTemporalServicio {
       estado: 'PENDIENTE',
       venceEn,
       mesaId: datos.mesaId ?? null,
-      items: structuredClone(datos.items)
+      items: normalizarItems(datos.items)
     };
 
     await this.repositorio.guardar({
