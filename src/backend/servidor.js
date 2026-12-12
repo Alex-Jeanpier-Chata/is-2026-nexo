@@ -31,7 +31,7 @@ async function iniciar() {
       instancia.once('error', reject);
     });
     configurarApagado(servidor, pool, registrar);
-    registrar('servidor_iniciado', { puerto, codigo: 'ENSAYO_REVERSION' });
+    registrar('servidor_iniciado', { puerto });
   } catch (error) {
     await pool.end();
     throw error;
