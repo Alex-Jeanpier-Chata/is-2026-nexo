@@ -277,3 +277,17 @@ Los eventos operativos se escriben como JSON en stdout o stderr, mediante `event
 Un fallo se propaga con contexto; no se convierte en una respuesta de éxito ni se oculta con un catch vacío. El límite HTTP registra el evento y devuelve una respuesta genérica ante errores inesperados. Los errores de arranque y migración terminan con código distinto de cero. SIGTERM y SIGINT detienen la escucha, esperan solicitudes en curso y cierran el pool; el cierre forzado queda limitado a diez segundos.
 
 El autor prueba el camino de error y el revisor comprueba el resultado observable y los registros. Fuentes: Wiggins (2017), factores IV, VI, IX y XI; Martin (2008), cap. 7; SWEBOK v4.0, KA 4, § 4.5; guía S14.
+
+## 16. Integración continua y contrato (S15)
+
+El flujo `.github/workflows/ci.yml` se ejecuta ante pull requests hacia develop y main y pushes a esas ramas. El trabajo `build-and-test` obtiene una copia limpia, instala mediante `npm ci`, comprueba la sintaxis, ejecuta la suite completa, valida OpenAPI, ejecuta las pruebas HTTP de contrato y construye la imagen. No publica imágenes, no despliega ni usa secretos de destino. Su límite de ejecución es diez minutos.
+
+Las pruebas leen el contrato vigente y comprueban código HTTP, esquema del cuerpo y, aparte, propiedades no declaradas en las respuestas de éxito. La matriz contiene una fila por operación, códigos cubiertos, pruebas y commit o motivo de su estado. Las operaciones sin implementación se mantienen identificadas; no se presentan como validadas.
+
+Todo cambio del contrato requiere un PR propio, decisión de la custodia e incremento de info.version. El contrato heredado se conserva como línea base. No se modifica únicamente para que el código existente pase las pruebas; una diferencia se resuelve en el código o se justifica como decisión de interfaz.
+
+Antes de integrar se comprueba `build-and-test` en verde sobre el contenido final y la revisión de otro integrante. La administración del repositorio configura ese check como obligatorio en develop. Si los permisos o el plan lo impiden, se aplica la contingencia S15: registrar la limitación y comprobar el verde manualmente en cada integración.
+
+Quien integra la última línea base atiende un tronco rojo de inmediato; el equipo fija un objetivo de primera atención dentro de una hora de detectarlo y detiene nuevas integraciones hasta recuperar el verde. Una prueba inestable se investiga y registra con responsable y fecha; no se desactiva en silencio.
+
+El autor conserva salidas y trazabilidad; la custodia revisa decisiones de interfaz; el revisor contrasta cada requisito y el integrador verifica checks y aprobación. Fuente: guía S15, apartados 5 a 12; SWEBOK v4.0, KA 4 § 4.1; Forsgren et al. (2018), caps. 4 y 7.
