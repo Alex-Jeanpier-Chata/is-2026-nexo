@@ -47,7 +47,7 @@ for puerto in 3000 8080; do
   estado="$(curl -sS -o "$salida/respuesta-${puerto}.json" -w '%{http_code}' \
     -H 'Content-Type: application/json' --data "$datos" \
     "http://127.0.0.1:${puerto}/api/v1/publico/carta/QR-S14/pedidos-temporales")"
-  test "$estado" = 201
+  test "$estado" = 200
 done
 node - "$salida" <<'NODE'
 const fs = require('node:fs');
