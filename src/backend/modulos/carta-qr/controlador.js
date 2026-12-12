@@ -4,9 +4,9 @@ class PedidoTemporalControlador {
     this.crearPedidoTemporal = this.crearPedidoTemporal.bind(this);
   }
 
-  crearPedidoTemporal(req, res, next) {
+  async crearPedidoTemporal(req, res, next) {
     try {
-      const pedidoTemporal = this.servicio.crearPedidoTemporal(
+      const pedidoTemporal = await this.servicio.crearPedidoTemporal(
         req.params.codigoQr,
         req.body
       );
