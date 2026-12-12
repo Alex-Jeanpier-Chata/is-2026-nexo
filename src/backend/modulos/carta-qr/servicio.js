@@ -1,5 +1,6 @@
 
 const { randomUUID } = require('node:crypto');
+const calcularVencimiento = require('./calcular-vencimiento');
 
 const LIMITE_CARACTERES_OBSERVACION = 500;
 
@@ -100,9 +101,7 @@ class PedidoTemporalServicio {
   crearPedidoTemporal(codigoQr, datos) {
     this.validarPedido(datos);
 
-    const venceEn = new Date(
-      Date.now() + this.vigenciaMinutos * 60 * 1000
-    ).toISOString();
+    const venceEn = calcularVencimiento(Date.now(), this.vigenciaMinutos);
 
     const pedidoTemporal = {
       referencia: randomUUID(),

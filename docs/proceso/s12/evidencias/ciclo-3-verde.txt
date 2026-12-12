@@ -1,0 +1,63 @@
+
+> is-2026-nexo@1.0.0 test
+> node --test
+
+✔ configuración: rechaza vigencia undefined (3.364ms)
+✔ configuración: rechaza vigencia 0 (0.2395ms)
+✔ configuración: rechaza vigencia -1 (0.2547ms)
+✔ configuración: rechaza vigencia 1.5 (0.2207ms)
+✔ configuración: rechaza vigencia 2 (0.2262ms)
+✔ configuración: rechaza vigencia NaN (0.2016ms)
+✔ configuración: rechaza vigencia Infinity (0.2096ms)
+✔ CU-06: rechaza estructura null (1.3134ms)
+✔ CU-06: rechaza estructura [] (0.2857ms)
+✔ CU-06: rechaza estructura "pedido" (0.4768ms)
+✔ CU-06: rechaza estructura {} (0.2624ms)
+✔ CU-06: rechaza estructura {"items":{}} (0.2461ms)
+✔ CU-06: rechaza estructura {"items":[]} (0.1786ms)
+✔ CU-06: rechaza item null (0.4687ms)
+✔ CU-06: rechaza item [] (0.1715ms)
+✔ CU-06: rechaza item "item" (0.1289ms)
+✔ CU-06: rechaza item {} (0.1693ms)
+✔ CU-06: rechaza item {"productoId":4,"cantidad":1} (0.1021ms)
+✔ CU-06: rechaza observacion de tipo object y longitud undefined (0.2261ms)
+✔ CU-06: rechaza observacion de tipo number y longitud undefined (0.1077ms)
+✔ CU-06: rechaza observacion de tipo string y longitud 501 (0.255ms)
+✔ CU-06: rechaza item.observacion de tipo object y longitud undefined (0.2131ms)
+✔ CU-06: rechaza item.observacion de tipo number y longitud undefined (0.4565ms)
+✔ CU-06: rechaza item.observacion de tipo string y longitud 501 (0.1168ms)
+✔ CU-06: acepta exactamente 500 puntos Unicode en ambas observaciones (0.3655ms)
+✔ CU-06: rechaza opción null (0.2131ms)
+✔ CU-06: rechaza opción [] (0.1023ms)
+✔ CU-06: rechaza opción 3 (0.1044ms)
+✔ CU-06: rechaza opción {"nombre":null} (0.0947ms)
+✔ CU-06: rechaza opción {"valor":2} (0.0842ms)
+✔ CU-06: acepta las propiedades opcionales de opciones según OpenAPI (0.166ms)
+✔ CU-06: conserva la entrada y separa respuesta, entrada y registro guardado (4.4755ms)
+✔ repositorio: cada instancia aísla sus datos y una referencia ausente devuelve null (0.4242ms)
+✔ repositorio: guardar y buscar entregan copias independientes (0.3693ms)
+✔ controlador: propaga errores inesperados sin convertirlos en un error de pedido (0.5227ms)
+✔ CU-06: crea un pedido temporal valido (153.2709ms)
+✔ CU-06: rechaza un pedido sin productos (16.1714ms)
+✔ CU-06: rechaza un pedido sin campo items (8.3705ms)
+✔ DT-01: rechaza un productoId invalido (7.6682ms)
+✔ DT-01: rechaza cantidad igual a cero (9.8378ms)
+✔ DT-01: rechaza cantidades negativas (8.1219ms)
+✔ DT-01: rechaza cantidades decimales (8.8433ms)
+✔ DT-01: rechaza cantidad como texto (8.7089ms)
+✔ DT-01: rechaza mesaId invalido (9.4025ms)
+✔ DT-01: rechaza observacion mayor a 500 caracteres (9.627ms)
+✔ DT-01: rechaza observacion de item mayor a 500 caracteres (8.5186ms)
+✔ DT-01: rechaza opciones con formato incorrecto (6.6802ms)
+✔ CU-06: acepta valores opcionales validos (8.6385ms)
+✔ vencimiento: suma un minuto a una fecha conocida (4.4402ms)
+✔ vencimiento: respeta otros minutos, fecha y cambio de día (0.336ms)
+✔ vencimiento: rechaza minutos fuera del dominio de configuración (2.0658ms)
+ℹ tests 51
+ℹ suites 0
+ℹ pass 51
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1051.1114
