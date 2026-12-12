@@ -1,0 +1,380 @@
+{
+  "herramienta": "Acorn 8.19.2; scripts/calidad.js",
+  "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+  "criterio": "Líneas físicas inclusivas; parámetros de firma; v(G)=1+if/bucles/catch/case no default/ternarios/operadores lógicos; profundidad de estructuras de control. Cuerpos de funciones anidadas se miden por separado.",
+  "alcance": "Todos los archivos JavaScript de src/backend. No evalúa intención de nombres ni sustituye revisión humana.",
+  "umbrales": {
+    "lineas": 30,
+    "parametros": 3,
+    "complejidad": 10,
+    "anidamiento": 3
+  },
+  "archivos": 11,
+  "funciones": [
+    {
+      "archivo": "src/backend/apagado.js",
+      "linea": 1,
+      "nombre": "configurarApagado",
+      "lineas": 24,
+      "parametros": 3,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/apagado.js",
+      "linea": 3,
+      "nombre": "cerrar",
+      "lineas": 19,
+      "parametros": 0,
+      "complejidad": 3,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/apagado.js",
+      "linea": 7,
+      "nombre": "(callback)",
+      "lineas": 1,
+      "parametros": 0,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/apagado.js",
+      "linea": 10,
+      "nombre": "(callback)",
+      "lineas": 3,
+      "parametros": 2,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/apagado.js",
+      "linea": 11,
+      "nombre": "(callback)",
+      "lineas": 1,
+      "parametros": 1,
+      "complejidad": 2,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/configuracion.js",
+      "linea": 1,
+      "nombre": "enteroPositivo",
+      "lineas": 6,
+      "parametros": 2,
+      "complejidad": 5,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/configuracion.js",
+      "linea": 8,
+      "nombre": "leerConfiguracion",
+      "lineas": 14,
+      "parametros": 1,
+      "complejidad": 3,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/errores.js",
+      "linea": 1,
+      "nombre": "crearManejadorErrores",
+      "lineas": 10,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/errores.js",
+      "linea": 2,
+      "nombre": "(callback)",
+      "lineas": 8,
+      "parametros": 4,
+      "complejidad": 3,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/eventos.js",
+      "linea": 1,
+      "nombre": "crearRegistrador",
+      "lineas": 9,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/eventos.js",
+      "linea": 2,
+      "nombre": "(callback)",
+      "lineas": 7,
+      "parametros": 2,
+      "complejidad": 4,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/calcular-vencimiento.js",
+      "linea": 3,
+      "nombre": "calcularVencimiento",
+      "lineas": 7,
+      "parametros": 2,
+      "complejidad": 3,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/controlador.js",
+      "linea": 2,
+      "nombre": "constructor",
+      "lineas": 4,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/controlador.js",
+      "linea": 7,
+      "nombre": "crearPedidoTemporal",
+      "lineas": 19,
+      "parametros": 3,
+      "complejidad": 3,
+      "anidamiento": 2
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/normalizar-items.js",
+      "linea": 1,
+      "nombre": "seleccionarPropiedades",
+      "lineas": 4,
+      "parametros": 2,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/normalizar-items.js",
+      "linea": 2,
+      "nombre": "(callback)",
+      "lineas": 1,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/normalizar-items.js",
+      "linea": 3,
+      "nombre": "(callback)",
+      "lineas": 1,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/normalizar-items.js",
+      "linea": 6,
+      "nombre": "normalizarItems",
+      "lineas": 10,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/normalizar-items.js",
+      "linea": 7,
+      "nombre": "(callback)",
+      "lineas": 8,
+      "parametros": 1,
+      "complejidad": 2,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/normalizar-items.js",
+      "linea": 10,
+      "nombre": "(callback)",
+      "lineas": 2,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/repositorio-mysql.js",
+      "linea": 2,
+      "nombre": "constructor",
+      "lineas": 3,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/repositorio-mysql.js",
+      "linea": 6,
+      "nombre": "guardar",
+      "lineas": 11,
+      "parametros": 1,
+      "complejidad": 2,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/repositorio-mysql.js",
+      "linea": 18,
+      "nombre": "buscarPorReferencia",
+      "lineas": 7,
+      "parametros": 1,
+      "complejidad": 2,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/rutas.js",
+      "linea": 3,
+      "nombre": "crearRutasCartaQr",
+      "lineas": 10,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 9,
+      "nombre": "constructor",
+      "lineas": 8,
+      "parametros": 2,
+      "complejidad": 3,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 18,
+      "nombre": "generarError",
+      "lineas": 5,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 24,
+      "nombre": "esUuidValido",
+      "lineas": 4,
+      "parametros": 1,
+      "complejidad": 2,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 29,
+      "nombre": "validarObservacion",
+      "lineas": 6,
+      "parametros": 2,
+      "complejidad": 4,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 36,
+      "nombre": "validarPedido",
+      "lineas": 17,
+      "parametros": 1,
+      "complejidad": 6,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 54,
+      "nombre": "validarItem",
+      "lineas": 17,
+      "parametros": 1,
+      "complejidad": 7,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 72,
+      "nombre": "validarOpciones",
+      "lineas": 15,
+      "parametros": 1,
+      "complejidad": 5,
+      "anidamiento": 2
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 88,
+      "nombre": "esOpcionInvalida",
+      "lineas": 6,
+      "parametros": 1,
+      "complejidad": 7,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 95,
+      "nombre": "esEstructuraPedidoInvalida",
+      "lineas": 6,
+      "parametros": 1,
+      "complejidad": 5,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "linea": 102,
+      "nombre": "crearPedidoTemporal",
+      "lineas": 21,
+      "parametros": 2,
+      "complejidad": 3,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/servidor.js",
+      "linea": 13,
+      "nombre": "crearApp",
+      "lineas": 8,
+      "parametros": 1,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/servidor.js",
+      "linea": 22,
+      "nombre": "iniciar",
+      "lineas": 18,
+      "parametros": 0,
+      "complejidad": 3,
+      "anidamiento": 1
+    },
+    {
+      "archivo": "src/backend/servidor.js",
+      "linea": 29,
+      "nombre": "(callback)",
+      "lineas": 4,
+      "parametros": 2,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/servidor.js",
+      "linea": 30,
+      "nombre": "(callback)",
+      "lineas": 1,
+      "parametros": 0,
+      "complejidad": 1,
+      "anidamiento": 0
+    },
+    {
+      "archivo": "src/backend/servidor.js",
+      "linea": 42,
+      "nombre": "(callback)",
+      "lineas": 4,
+      "parametros": 0,
+      "complejidad": 1,
+      "anidamiento": 0
+    }
+  ],
+  "hallazgos": [
+    {
+      "archivo": "src/backend/errores.js",
+      "linea": 2,
+      "nombre": "(callback)",
+      "lineas": 8,
+      "parametros": 4,
+      "complejidad": 3,
+      "anidamiento": 1,
+      "medida": "parametros",
+      "limite": 3,
+      "motivo": "Express identifica middleware de errores por sus cuatro parámetros; requisito técnico, conservar la firma."
+    }
+  ]
+}
