@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const Controlador = require('../src/backend/modulos/carta-qr/controlador');
 
-test('controlador: responde 201 con el pedido temporal creado', () => {
+test('controlador: responde 201 con el pedido temporal creado', async () => {
   const pedidoTemporal = { referencia: 'R1', estado: 'PENDIENTE' };
   const servicio = {
     crearPedidoTemporal: (codigoQr, datos) => {
@@ -25,16 +25,17 @@ test('controlador: responde 201 con el pedido temporal creado', () => {
     }
   };
 
-  assert.equal(controlador.crearPedidoTemporal({
+  const resultado = await controlador.crearPedidoTemporal({
     params: { codigoQr: 'QR-PRUEBA' },
     body: { items: [{ cantidad: 1 }] }
-  }, respuesta, () => assert.fail('No debe propagar un error')),
-  pedidoTemporal);
+  }, respuesta, () => assert.fail('No debe propagar un error'));
+
+  assert.equal(resultado, pedidoTemporal);
   assert.equal(estado, 201);
   assert.equal(cuerpo, pedidoTemporal);
 });
 
-test('controlador: convierte un pedido inválido en respuesta 400', () => {
+test('controlador: convierte un pedido inválido en respuesta 400', async () => {
   const controlador = new Controlador({
     crearPedidoTemporal: () => {
       const error = new Error('El pedido temporal debe contener al menos un item.');
@@ -55,8 +56,11 @@ test('controlador: convierte un pedido inválido en respuesta 400', () => {
     }
   };
 
-  const resultado = controlador.crearPedidoTemporal({ params: { codigoQr: 'QR' }, body: {} }, respuesta,
-    () => assert.fail('El error de validación debe responderse, no propagarse'));
+  const resultado = await controlador.crearPedidoTemporal(
+    { params: { codigoQr: 'QR' }, body: {} },
+    respuesta,
+    () => assert.fail('El error de validación debe responderse, no propagarse')
+  );
 
   assert.equal(resultado, respuesta);
   assert.equal(estado, 400);
@@ -66,22 +70,26 @@ test('controlador: convierte un pedido inválido en respuesta 400', () => {
   });
 });
 
-test('controlador: propaga errores de infraestructura sin alterar su identidad', () => {
+test('controlador: propaga errores de infraestructura sin alterar su identidad', async () => {
   const errorInfraestructura = new Error('Almacenamiento no disponible');
   const controlador = new Controlador({
     crearPedidoTemporal: () => { throw errorInfraestructura; }
   });
   let propagado;
 
-  const resultado = controlador.crearPedidoTemporal({ params: { codigoQr: 'QR' }, body: {} }, {}, (error) => {
-    propagado = error;
-  });
+  const resultado = await controlador.crearPedidoTemporal(
+    { params: { codigoQr: 'QR' }, body: {} },
+    {},
+    (error) => {
+      propagado = error;
+    }
+  );
 
   assert.equal(resultado, undefined);
   assert.equal(propagado, errorInfraestructura);
 });
 
-test('controlador: conserva el contexto al invocar el manejador separado', () => {
+test('controlador: conserva el contexto al invocar el manejador separado', async () => {
   const controlador = new Controlador({
     crearPedidoTemporal() {
       assert.equal(this, controlador.servicio);
@@ -95,7 +103,7 @@ test('controlador: conserva el contexto al invocar el manejador separado', () =>
     json(valor) { cuerpo = valor; return valor; }
   };
 
-  manejador({ params: { codigoQr: 'QR' }, body: {} }, respuesta, (error) => {
+  await manejador({ params: { codigoQr: 'QR' }, body: {} }, respuesta, (error) => {
     assert.ifError(error);
   });
 
