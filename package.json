@@ -7,9 +7,14 @@
     "doc": "docs"
   },
   "scripts": {
-    "test": "node --test",
-    "test:unit": "node --test test/carta-qr-unitario.test.js test/vencimiento.test.js test/controlador-unitario.test.js",
-    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/backend/modulos/**/*.js",
+    "test": "node --test test/*.test.js test/contrato/*.test.js",
+    "build": "node scripts/comprobar-sintaxis.js",
+    "validate:contract": "node scripts/validar-contrato.js",
+    "test:contract": "node --test test/contrato/*.test.js",
+    "matrix:contract": "node scripts/matriz-contrato.js",
+    "test:unit": "node --test test/carta-qr-unitario.test.js test/configuracion-unitario.test.js test/eventos-unitario.test.js test/mysql-unitario.test.js test/vencimiento.test.js test/controlador-unitario.test.js",
+    "db:migrate": "node scripts/migrar.js",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/backend/modulos/**/*.js test/*.test.js",
     "start": "node src/backend/servidor.js",
     "dev": "node --watch src/backend/servidor.js"
   },
@@ -26,6 +31,12 @@
   },
   "homepage": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo#readme",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "mysql2": "3.26.6"
+  },
+  "devDependencies": {
+    "@apidevtools/swagger-parser": "13.1.0",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
   }
 }

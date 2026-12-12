@@ -259,3 +259,45 @@ El número de versión y la fecha de última actualización se modifican en el m
 - **Verificación.** El autor registra las ejecuciones y la cobertura; el revisor contrasta aserciones, aislamiento, mensajes de fallo y trazabilidad; Alex o el integrador designado comprueba la suite y aprobación antes del merge. Cada integrante conserva sus propios ciclos y su ensayo de defecto.
 
 Fundamento: guía práctica y referencia rápida S12 (apartados 7 a 12); Beck (2002, caps. 17, 27 y 32); Flores y Vazquez (2012, tablas 2 y 3); SWEBOK v4.0 (KA 5, §§ 3.2.1 y 4). Herramienta: [documentación de Node.js](https://nodejs.org/download/release/v24.11.1/docs/api/test.html#collecting-code-coverage). Los resultados de la rama y los del tronco se registran por separado.
+
+## 14. Configuración y secretos (S14, factor III)
+
+La plantilla `.env.example` declara las variables de despliegue y ejemplos inofensivos. La aplicación lee variables independientes de `process.env`; el archivo de plantilla no se carga automáticamente. Los archivos `.env` y `.env.*` locales se excluyen de Git, salvo `.env.example`.
+
+Los valores obligatorios se validan antes de arrancar. Un error de configuración identifica la variable, nunca imprime su valor. No se incorporan secretos al código, imagen, argumentos de construcción o logs. Si aparece una credencial expuesta, se revoca o rota en el servicio emisor; retirarla del archivo no basta. El autor registra la actuación sin copiar el secreto y el revisor comprueba plantilla, exclusiones y diferencias antes de integrar.
+
+Fuente: Wiggins (2017), factor III; guía S14, política de configuración y secretos.
+
+## 15. Estado, eventos y errores (S14)
+
+Los pedidos de producción se guardan en MySQL, identificado por `MYSQL_URL`. El adaptador en memoria pertenece exclusivamente a las pruebas. El esquema se prepara con `npm run db:migrate`, como proceso administrativo separado, usando la misma versión que la API.
+
+Los eventos operativos se escriben como JSON en stdout o stderr, mediante `eventos.js`. No se crean archivos de logs. Los registros admiten fecha, nivel, evento, código y puerto; excluyen cuerpos HTTP, credenciales, cadenas de conexión y detalles SQL. El entorno captura y conserva estos flujos.
+
+Un fallo se propaga con contexto; no se convierte en una respuesta de éxito ni se oculta con un catch vacío. El límite HTTP registra el evento y devuelve una respuesta genérica ante errores inesperados. Los errores de arranque y migración terminan con código distinto de cero. SIGTERM y SIGINT detienen la escucha, esperan solicitudes en curso y cierran el pool; el cierre forzado queda limitado a diez segundos.
+
+El autor prueba el camino de error y el revisor comprueba el resultado observable y los registros. Fuentes: Wiggins (2017), factores IV, VI, IX y XI; Martin (2008), cap. 7; SWEBOK v4.0, KA 4, § 4.5; guía S14.
+
+## 16. Integración continua y contrato (S15)
+
+El flujo `.github/workflows/ci.yml` se ejecuta ante pull requests hacia develop y main y pushes a esas ramas. El trabajo `build-and-test` obtiene una copia limpia, instala mediante `npm ci`, comprueba la sintaxis, ejecuta la suite completa, valida OpenAPI, ejecuta las pruebas HTTP de contrato y construye la imagen. No publica imágenes, no despliega ni usa secretos de destino. Su límite de ejecución es diez minutos.
+
+Las pruebas leen el contrato vigente y comprueban código HTTP, esquema del cuerpo y, aparte, propiedades no declaradas en las respuestas de éxito. La matriz contiene una fila por operación, códigos cubiertos, pruebas y commit o motivo de su estado. Las operaciones sin implementación se mantienen identificadas; no se presentan como validadas.
+
+Todo cambio del contrato requiere un PR propio, decisión de la custodia e incremento de info.version. El contrato heredado se conserva como línea base. No se modifica únicamente para que el código existente pase las pruebas; una diferencia se resuelve en el código o se justifica como decisión de interfaz.
+
+Antes de integrar se comprueba `build-and-test` en verde sobre el contenido final y la revisión de otro integrante. La administración del repositorio configura ese check como obligatorio en develop. Si los permisos o el plan lo impiden, se aplica la contingencia S15: registrar la limitación y comprobar el verde manualmente en cada integración.
+
+Quien integra la última línea base atiende un tronco rojo de inmediato; el equipo fija un objetivo de primera atención dentro de una hora de detectarlo y detiene nuevas integraciones hasta recuperar el verde. Una prueba inestable se investiga y registra con responsable y fecha; no se desactiva en silencio.
+
+El autor conserva salidas y trazabilidad; la custodia revisa decisiones de interfaz; el revisor contrasta cada requisito y el integrador verifica checks y aprobación. Fuente: guía S15, apartados 5 a 12; SWEBOK v4.0, KA 4 § 4.1; Forsgren et al. (2018), caps. 4 y 7.
+
+## 17. Entrega verificable y reversión (S16)
+
+La entrega normal se ejecuta exclusivamente en el pipeline tras un push integrado en `develop`. Los pull requests validan código, contrato, cobertura y calidad; no publican ni despliegan. La construcción produce una sola imagen, identificada por el SHA completo y comprobada con MySQL y HTTP. Publicación y destino reciben ese mismo artefacto, verifican su identidad y descargan por digest; no reconstruyen.
+
+El destino del curso es el entorno efímero de verificación de GitHub Actions, conforme a la contingencia de la guía S16. No representa un servicio alojado permanente. El flujo registra commit, image ID, digest, ejecución, timestamps y resultado de la prueba de humo. Solo el job de publicación dispone de `packages: write`; los demás reciben permisos de lectura necesarios. Las acciones se fijan por SHA, las dependencias por lockfile y los valores de credenciales quedan fuera de informes y artefactos. `GITHUB_TOKEN` es temporal; no se requieren secretos externos del destino.
+
+La reversión se tramita por un PR con `git revert` de un cambio compatible y vuelve a ejecutar el pipeline completo. Se registran las referencias antes y después y el intervalo hasta smoke verde. El ensayo usa un cambio inocuo sin migración de esquema; no cuenta como incidente ni como fallo de cambio. Ante una migración incompatible, se detiene la entrega y se define una compensación compatible antes de revertir.
+
+El reporte conserva todas las filas y el orden de la matriz heredada, separa conformidad funcional y física y enlaza el commit auditado y su ejecución. Una prueba parcial no certifica un requisito completo. Las métricas indican herramienta, criterio, ventana y muestra; la ausencia de incidentes no se convierte en un tiempo de recuperación de cero. La etiqueta de entrega identifica el corte verificado y no acredita por sí sola la implementación de todo el sistema.

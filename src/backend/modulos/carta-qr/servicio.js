@@ -1,6 +1,7 @@
 
 const { randomUUID } = require('node:crypto');
 const calcularVencimiento = require('./calcular-vencimiento');
+const normalizarItems = require('./normalizar-items');
 
 const LIMITE_CARACTERES_OBSERVACION = 500;
 
@@ -98,7 +99,7 @@ class PedidoTemporalServicio {
       datos.items.length === 0;
   }
 
-  crearPedidoTemporal(codigoQr, datos) {
+  async crearPedidoTemporal(codigoQr, datos) {
     this.validarPedido(datos);
 
     const venceEn = calcularVencimiento(Date.now(), this.vigenciaMinutos);
@@ -108,10 +109,10 @@ class PedidoTemporalServicio {
       estado: 'PENDIENTE',
       venceEn,
       mesaId: datos.mesaId ?? null,
-      items: structuredClone(datos.items)
+      items: normalizarItems(datos.items)
     };
 
-    this.repositorio.guardar({
+    await this.repositorio.guardar({
       ...pedidoTemporal,
       codigoQr,
       observacion: datos.observacion ?? null
