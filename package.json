@@ -12,7 +12,7 @@
     "validate:contract": "node scripts/validar-contrato.js",
     "test:contract": "node --test test/contrato/*.test.js",
     "matrix:contract": "node scripts/matriz-contrato.js",
-    "test:unit": "node --test test/carta-qr-unitario.test.js test/configuracion-unitario.test.js test/eventos-unitario.test.js test/mysql-unitario.test.js test/vencimiento.test.js",
+    "test:unit": "node --test test/carta-qr-unitario.test.js test/configuracion-unitario.test.js test/eventos-unitario.test.js test/mysql-unitario.test.js test/vencimiento.test.js test/controlador-unitario.test.js",
     "db:migrate": "node scripts/migrar.js",
     "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/backend/**/*.js test/*.test.js test/contrato/*.test.js",
     "start": "node src/backend/servidor.js",
