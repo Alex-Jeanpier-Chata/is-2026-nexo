@@ -1,0 +1,50 @@
+
+> is-2026-nexo@1.0.0 test:unit
+> node --test test/carta-qr-unitario.test.js test/vencimiento.test.js
+
+✔ configuración: rechaza vigencia undefined (4.3534ms)
+✔ configuración: rechaza vigencia 0 (0.3949ms)
+✔ configuración: rechaza vigencia -1 (0.3295ms)
+✔ configuración: rechaza vigencia 1.5 (0.3311ms)
+✔ configuración: rechaza vigencia 2 (0.3635ms)
+✔ configuración: rechaza vigencia NaN (0.3467ms)
+✔ configuración: rechaza vigencia Infinity (2.2616ms)
+✔ CU-06: rechaza estructura null (1.313ms)
+✔ CU-06: rechaza estructura [] (0.2457ms)
+✔ CU-06: rechaza estructura "pedido" (0.5572ms)
+✔ CU-06: rechaza estructura {} (0.2126ms)
+✔ CU-06: rechaza estructura {"items":{}} (0.2131ms)
+✔ CU-06: rechaza estructura {"items":[]} (0.2762ms)
+✔ CU-06: rechaza item null (0.6024ms)
+✔ CU-06: rechaza item [] (0.3429ms)
+✔ CU-06: rechaza item "item" (0.273ms)
+✔ CU-06: rechaza item {} (0.3271ms)
+✔ CU-06: rechaza item {"productoId":4,"cantidad":1} (0.2204ms)
+✔ CU-06: rechaza observacion de tipo object y longitud undefined (0.3241ms)
+✔ CU-06: rechaza observacion de tipo number y longitud undefined (0.1555ms)
+✔ CU-06: rechaza observacion de tipo string y longitud 501 (0.1267ms)
+✔ CU-06: rechaza item.observacion de tipo object y longitud undefined (0.2758ms)
+✔ CU-06: rechaza item.observacion de tipo number y longitud undefined (0.3283ms)
+✔ CU-06: rechaza item.observacion de tipo string y longitud 501 (0.2338ms)
+✔ CU-06: acepta exactamente 500 puntos Unicode en ambas observaciones (0.7047ms)
+✔ CU-06: rechaza opción null (0.5128ms)
+✔ CU-06: rechaza opción [] (0.2323ms)
+✔ CU-06: rechaza opción 3 (0.2369ms)
+✔ CU-06: rechaza opción {"nombre":null} (0.2169ms)
+✔ CU-06: rechaza opción {"valor":2} (0.2372ms)
+✔ CU-06: acepta las propiedades opcionales de opciones según OpenAPI (0.3216ms)
+✔ CU-06: conserva la entrada y separa respuesta, entrada y registro guardado (7.4797ms)
+✔ repositorio: cada instancia aísla sus datos y una referencia ausente devuelve null (0.5278ms)
+✔ repositorio: guardar y buscar entregan copias independientes (0.4142ms)
+✔ controlador: propaga errores inesperados sin convertirlos en un error de pedido (0.5828ms)
+✔ vencimiento: suma un minuto a una fecha conocida (6.2982ms)
+✔ vencimiento: respeta otros minutos, fecha y cambio de día (0.4125ms)
+✔ vencimiento: rechaza minutos fuera del dominio de configuración (2.6789ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 303.7497
