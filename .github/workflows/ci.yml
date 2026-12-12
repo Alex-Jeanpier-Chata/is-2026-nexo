@@ -1,0 +1,51 @@
+name: HELA - construccion y contrato
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: [develop, main]
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      NODE_ENV: test
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.11.1'
+          cache: npm
+      - name: Instalar dependencias fijadas
+        run: npm ci
+      - name: Comprobar construccion JavaScript
+        run: |
+          mkdir -p evidencias-ci
+          npm run build | tee evidencias-ci/construccion.txt
+      - name: Ejecutar suite completa
+        run: npm test | tee evidencias-ci/pruebas.txt
+      - name: Validar OpenAPI
+        run: npm run validate:contract | tee evidencias-ci/contrato.txt
+      - name: Probar respuestas HTTP contra el contrato
+        run: npm run test:contract | tee evidencias-ci/pruebas-contrato.txt
+      - name: Construir imagen sin publicar
+        run: docker build --tag "hela-ci:${GITHUB_SHA}" .
+      - name: Generar matriz de conformidad
+        run: npm run matrix:contract
+      - name: Conservar resultados
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: s15-ci-${{ github.run_id }}
+          path: |
+            evidencias-ci/
+            docs/proceso/s15/matriz-conformidad.json
+            docs/proceso/s15/matriz-conformidad.md
+          retention-days: 30
