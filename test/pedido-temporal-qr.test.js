@@ -2,9 +2,9 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-process.env.PEDIDO_TEMPORAL_VIGENCIA_MINUTOS = '1';
-
-const app = require('../src/backend/servidor');
+const crearApp = require('../src/backend/servidor');
+const Repositorio = require('./soporte/repositorio-memoria');
+const app = crearApp({ repositorio: new Repositorio(), vigenciaMinutos: 1 });
 
 const PRODUCTO_VALIDO = '11111111-1111-4111-8111-111111111111';
 const MESA_VALIDA = '22222222-2222-4222-8222-222222222222';

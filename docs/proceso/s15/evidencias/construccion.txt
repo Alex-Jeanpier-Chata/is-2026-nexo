@@ -1,0 +1,5 @@
+
+> is-2026-nexo@1.0.0 build
+> node scripts/comprobar-sintaxis.js
+
+Sintaxis JavaScript válida en src, scripts y test.

@@ -1,0 +1,1 @@
+ghcr.io/alex-jeanpier-chata/is-2026-nexo/hela-api@sha256:f5fcacc5260b7f819978a972cc2a779cc39b131e36b30ae5eef6c2bdcaed9872
