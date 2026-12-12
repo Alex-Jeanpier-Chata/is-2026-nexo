@@ -1,0 +1,62 @@
+✔ CU06 contrato 201: esquema, valores y propiedades declaradas (473.028ms)
+✖ CU06 contrato 201: no filtra propiedades adicionales del cliente (20.4057ms)
+✔ CU06 contrato 400: {} (15.016ms)
+✔ CU06 contrato 400: {"items":[]} (8.5894ms)
+✔ CU06 contrato 400: {"items":[{"productoId":"11111111-1111-4111-8111-111111111111","cantidad":0}]} (11.0874ms)
+✔ CU06 contrato 400: {"items":[{"productoId":"invalido","cantidad":1}]} (10.8012ms)
+{"fecha":"2026-12-12T03:29:24.078Z","nivel":"error","evento":"solicitud_fallida","codigo":"ERROR_INTERNO"}
+✔ CU06 contrato 400: JSON mal formado (9.3164ms)
+{"fecha":"2026-12-12T03:29:24.086Z","nivel":"error","evento":"solicitud_fallida","codigo":"ERROR_INTERNO"}
+✖ CU06 contrato 500: escritura rechazada sin confirmar el pedido (8.5802ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 6
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2489.6063
+
+✖ failing tests:
+
+test at test\contrato\cu06.test.js:34:1
+✖ CU06 contrato 201: no filtra propiedades adicionales del cliente (20.4057ms)
+  AssertionError [ERR_ASSERTION]: Propiedad no declarada: $.items[0].interno
+  + actual - expected
+
+  + undefined
+  - true
+
+      at comprobarPropiedades (C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\contrato\verificar-respuesta.cjs:19:14)
+      at C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\contrato\verificar-respuesta.cjs:10:39
+      at Array.forEach (<anonymous>)
+      at comprobarPropiedades (C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\contrato\verificar-respuesta.cjs:10:12)
+      at comprobarPropiedades (C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\contrato\verificar-respuesta.cjs:15:20)
+      at verificarRespuesta (C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\contrato\verificar-respuesta.cjs:32:38)
+      at TestContext.<anonymous> (C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\contrato\cu06.test.js:39:3)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\contrato\cu06.test.js:57:1
+✖ CU06 contrato 500: escritura rechazada sin confirmar el pedido (8.5802ms)
+  AssertionError [ERR_ASSERTION]: Estado HTTP 500 no declarado
+      at verificarRespuesta (C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\contrato\verificar-respuesta.cjs:26:10)
+      at TestContext.<anonymous> (C:\Users\helbe\OneDrive\Documentos\New project\HELA\test\contrato\cu06.test.js:61:3)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
