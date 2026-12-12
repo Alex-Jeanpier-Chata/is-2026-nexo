@@ -1,0 +1,4846 @@
+{
+  "fuente": "HELA_Especificacion_del_Sistema_v1.0_Oficial.pdf, Anexo C, tabla 60, páginas 67–71",
+  "fuenteUrl": "https://drive.google.com/file/d/1u85MurFS3QOpN4VTmAZT3XOOpwC7Mtz2/view",
+  "arquitectura": "HELA_SAD_v2.0_Oficial.pdf, §§12.1–12.3, tablas 12–13, pp.17–19",
+  "criterio": "Contraste de las asociaciones heredadas con OpenAPI 0.2.2, inventario físico y pruebas del núcleo. Solo CU-06 tiene implementación backend. La auditoría de ausencia no equivale a ejecución funcional del requisito.",
+  "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+  "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388",
+  "total": 131,
+  "inventario": [
+    {
+      "archivo": "src/README.md",
+      "sha256": "6a373c50ec47d0bb845547301a691dfabfd92e714fb7ac25a81a5875ea567886"
+    },
+    {
+      "archivo": "src/backend/apagado.js",
+      "sha256": "3846bab993b421584cc9ee602cb7ec9080564076904ac02802fbe0f8e160db8e"
+    },
+    {
+      "archivo": "src/backend/configuracion.js",
+      "sha256": "9820d51ee4a2433b0035f52cd376f23fdfc9b8cffbd7c38fa9a3fd0db947a5aa"
+    },
+    {
+      "archivo": "src/backend/errores.js",
+      "sha256": "bfa556a897136770e0ca060e61b831143475a46061b6aeb6baf424c748d4d731"
+    },
+    {
+      "archivo": "src/backend/eventos.js",
+      "sha256": "1dfd749d67c6217ef3463cad0aea1bf3e9b4e506c1d0099ce2b1192d2c2db881"
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/calcular-vencimiento.js",
+      "sha256": "db14ce5a7b298242529670151dd88efc67f51ead46ef740ac825eff3f321a3f8"
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/controlador.js",
+      "sha256": "90e8f3a966e6c51f2b7d2a8e11e3098aa50dea4d2ed90947d301acd6a39d4ba2"
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/normalizar-items.js",
+      "sha256": "0b5f8c1363f2035c2c0eff547a551ba1b0922d2e54ce6597a5ab83472f8785d3"
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/repositorio-mysql.js",
+      "sha256": "33030569f437439cbacd013438f8be59d277059d5b517d3f044af8a9fa47749f"
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/rutas.js",
+      "sha256": "80c113c74ad67f3c8bd469f46e727ea3f1b2f265816d39a7864c25c5c60093ec"
+    },
+    {
+      "archivo": "src/backend/modulos/carta-qr/servicio.js",
+      "sha256": "57b5be17c288d79d0dda92a5f1be818c5df9255cd8495ea023df72e63a66ba8c"
+    },
+    {
+      "archivo": "src/backend/servidor.js",
+      "sha256": "74cdbbc66710a2681af223a2ae166f08882cc9ca936d590b6e60bf99ed5e058b"
+    }
+  ],
+  "filas": [
+    {
+      "requisito": "RF-ACC-01",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": [
+        "DP-07",
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones",
+          "id": "iniciarSesion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones/renovar",
+          "id": "renovarSesion"
+        },
+        {
+          "metodo": "delete",
+          "ruta": "/api/v1/autenticacion/sesiones/actual",
+          "id": "cerrarSesion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-02",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones",
+          "id": "iniciarSesion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones/renovar",
+          "id": "renovarSesion"
+        },
+        {
+          "metodo": "delete",
+          "ruta": "/api/v1/autenticacion/sesiones/actual",
+          "id": "cerrarSesion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-03",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones",
+          "id": "iniciarSesion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones/renovar",
+          "id": "renovarSesion"
+        },
+        {
+          "metodo": "delete",
+          "ruta": "/api/v1/autenticacion/sesiones/actual",
+          "id": "cerrarSesion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-04",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones",
+          "id": "iniciarSesion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones/renovar",
+          "id": "renovarSesion"
+        },
+        {
+          "metodo": "delete",
+          "ruta": "/api/v1/autenticacion/sesiones/actual",
+          "id": "cerrarSesion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-05",
+      "casosUso": [
+        "CU-01"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones",
+          "id": "iniciarSesion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones/renovar",
+          "id": "renovarSesion"
+        },
+        {
+          "metodo": "delete",
+          "ruta": "/api/v1/autenticacion/sesiones/actual",
+          "id": "cerrarSesion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-06",
+      "casosUso": [
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/usuarios",
+          "id": "listarUsuarios"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/usuarios",
+          "id": "crearUsuario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/usuarios/{usuarioId}",
+          "id": "actualizarUsuario"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/roles",
+          "id": "listarRoles"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/roles",
+          "id": "crearRol"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/roles/{rolId}/permisos",
+          "id": "actualizarPermisosRol"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-07",
+      "casosUso": [
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/usuarios",
+          "id": "listarUsuarios"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/usuarios",
+          "id": "crearUsuario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/usuarios/{usuarioId}",
+          "id": "actualizarUsuario"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/roles",
+          "id": "listarRoles"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/roles",
+          "id": "crearRol"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/roles/{rolId}/permisos",
+          "id": "actualizarPermisosRol"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-08",
+      "casosUso": [
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/usuarios",
+          "id": "listarUsuarios"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/usuarios",
+          "id": "crearUsuario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/usuarios/{usuarioId}",
+          "id": "actualizarUsuario"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/roles",
+          "id": "listarRoles"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/roles",
+          "id": "crearRol"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/roles/{rolId}/permisos",
+          "id": "actualizarPermisosRol"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-09",
+      "casosUso": [
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/usuarios",
+          "id": "listarUsuarios"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/usuarios",
+          "id": "crearUsuario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/usuarios/{usuarioId}",
+          "id": "actualizarUsuario"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/roles",
+          "id": "listarRoles"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/roles",
+          "id": "crearRol"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/roles/{rolId}/permisos",
+          "id": "actualizarPermisosRol"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-ACC-10",
+      "casosUso": [
+        "CU-01",
+        "CU-02"
+      ],
+      "procesos": [
+        "DP-07",
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones",
+          "id": "iniciarSesion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/autenticacion/sesiones/renovar",
+          "id": "renovarSesion"
+        },
+        {
+          "metodo": "delete",
+          "ruta": "/api/v1/autenticacion/sesiones/actual",
+          "id": "cerrarSesion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/usuarios",
+          "id": "listarUsuarios"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/usuarios",
+          "id": "crearUsuario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/usuarios/{usuarioId}",
+          "id": "actualizarUsuario"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/roles",
+          "id": "listarRoles"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/roles",
+          "id": "crearRol"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/roles/{rolId}/permisos",
+          "id": "actualizarPermisosRol"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-SAA-01",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "listarRestaurantesSaaS"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "crearRestauranteSaaS"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "consultarRestauranteSaaS"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "actualizarRestauranteSaaS"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}/modulos",
+          "id": "actualizarModulosSaaS"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-SAA-02",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "listarRestaurantesSaaS"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "crearRestauranteSaaS"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "consultarRestauranteSaaS"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "actualizarRestauranteSaaS"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}/modulos",
+          "id": "actualizarModulosSaaS"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-SAA-03",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "listarRestaurantesSaaS"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "crearRestauranteSaaS"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "consultarRestauranteSaaS"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "actualizarRestauranteSaaS"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}/modulos",
+          "id": "actualizarModulosSaaS"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-SAA-04",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "listarRestaurantesSaaS"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "crearRestauranteSaaS"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "consultarRestauranteSaaS"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "actualizarRestauranteSaaS"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}/modulos",
+          "id": "actualizarModulosSaaS"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-SAA-05",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "listarRestaurantesSaaS"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "crearRestauranteSaaS"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "consultarRestauranteSaaS"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "actualizarRestauranteSaaS"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}/modulos",
+          "id": "actualizarModulosSaaS"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-SAA-06",
+      "casosUso": [
+        "CU-28"
+      ],
+      "procesos": [
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "listarRestaurantesSaaS"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/saas/restaurantes",
+          "id": "crearRestauranteSaaS"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "consultarRestauranteSaaS"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+          "id": "actualizarRestauranteSaaS"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/saas/restaurantes/{restauranteId}/modulos",
+          "id": "actualizarModulosSaaS"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-RES-01",
+      "casosUso": [
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/restaurante",
+          "id": "consultarRestaurante"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/restaurante",
+          "id": "actualizarRestaurante"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/sucursales",
+          "id": "listarSucursales"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/sucursales",
+          "id": "crearSucursal"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/sucursales/{sucursalId}",
+          "id": "actualizarSucursal"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-RES-02",
+      "casosUso": [
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/restaurante",
+          "id": "consultarRestaurante"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/restaurante",
+          "id": "actualizarRestaurante"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/sucursales",
+          "id": "listarSucursales"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/sucursales",
+          "id": "crearSucursal"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/sucursales/{sucursalId}",
+          "id": "actualizarSucursal"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-RES-03",
+      "casosUso": [
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/restaurante",
+          "id": "consultarRestaurante"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/restaurante",
+          "id": "actualizarRestaurante"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/sucursales",
+          "id": "listarSucursales"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/sucursales",
+          "id": "crearSucursal"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/sucursales/{sucursalId}",
+          "id": "actualizarSucursal"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-RES-04",
+      "casosUso": [
+        "CU-02",
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/usuarios",
+          "id": "listarUsuarios"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/usuarios",
+          "id": "crearUsuario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/usuarios/{usuarioId}",
+          "id": "actualizarUsuario"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/roles",
+          "id": "listarRoles"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/roles",
+          "id": "crearRol"
+        },
+        {
+          "metodo": "put",
+          "ruta": "/api/v1/roles/{rolId}/permisos",
+          "id": "actualizarPermisosRol"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/restaurante",
+          "id": "consultarRestaurante"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/restaurante",
+          "id": "actualizarRestaurante"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/sucursales",
+          "id": "listarSucursales"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/sucursales",
+          "id": "crearSucursal"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/sucursales/{sucursalId}",
+          "id": "actualizarSucursal"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-RES-05",
+      "casosUso": [
+        "CU-03",
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/restaurante",
+          "id": "consultarRestaurante"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/restaurante",
+          "id": "actualizarRestaurante"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/sucursales",
+          "id": "listarSucursales"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/sucursales",
+          "id": "crearSucursal"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/sucursales/{sucursalId}",
+          "id": "actualizarSucursal"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-RES-06",
+      "casosUso": [
+        "CU-03"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/restaurante",
+          "id": "consultarRestaurante"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/restaurante",
+          "id": "actualizarRestaurante"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/sucursales",
+          "id": "listarSucursales"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/sucursales",
+          "id": "crearSucursal"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/sucursales/{sucursalId}",
+          "id": "actualizarSucursal"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-01",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/categorias",
+          "id": "listarCategorias"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/categorias",
+          "id": "crearCategoria"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/categorias/{categoriaId}",
+          "id": "actualizarCategoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos",
+          "id": "listarProductos"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/productos",
+          "id": "crearProducto"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "consultarProducto"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "actualizarProducto"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-02",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/categorias",
+          "id": "listarCategorias"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/categorias",
+          "id": "crearCategoria"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/categorias/{categoriaId}",
+          "id": "actualizarCategoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos",
+          "id": "listarProductos"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/productos",
+          "id": "crearProducto"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "consultarProducto"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "actualizarProducto"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-03",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/categorias",
+          "id": "listarCategorias"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/categorias",
+          "id": "crearCategoria"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/categorias/{categoriaId}",
+          "id": "actualizarCategoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos",
+          "id": "listarProductos"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/productos",
+          "id": "crearProducto"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "consultarProducto"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "actualizarProducto"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-04",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/categorias",
+          "id": "listarCategorias"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/categorias",
+          "id": "crearCategoria"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/categorias/{categoriaId}",
+          "id": "actualizarCategoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos",
+          "id": "listarProductos"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/productos",
+          "id": "crearProducto"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "consultarProducto"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "actualizarProducto"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-05",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/categorias",
+          "id": "listarCategorias"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/categorias",
+          "id": "crearCategoria"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/categorias/{categoriaId}",
+          "id": "actualizarCategoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos",
+          "id": "listarProductos"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/productos",
+          "id": "crearProducto"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "consultarProducto"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "actualizarProducto"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-06",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/categorias",
+          "id": "listarCategorias"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/categorias",
+          "id": "crearCategoria"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/categorias/{categoriaId}",
+          "id": "actualizarCategoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos",
+          "id": "listarProductos"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/productos",
+          "id": "crearProducto"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "consultarProducto"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "actualizarProducto"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-07",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/categorias",
+          "id": "listarCategorias"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/categorias",
+          "id": "crearCategoria"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/categorias/{categoriaId}",
+          "id": "actualizarCategoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos",
+          "id": "listarProductos"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/productos",
+          "id": "crearProducto"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "consultarProducto"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "actualizarProducto"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-08",
+      "casosUso": [
+        "CU-04"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/categorias",
+          "id": "listarCategorias"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/categorias",
+          "id": "crearCategoria"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/categorias/{categoriaId}",
+          "id": "actualizarCategoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos",
+          "id": "listarProductos"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/productos",
+          "id": "crearProducto"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "consultarProducto"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/productos/{productoId}",
+          "id": "actualizarProducto"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-09",
+      "casosUso": [
+        "CU-05"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/publico/carta/{codigoQr}",
+          "id": "consultarCartaPublica"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/publico/carta/{codigoQr}/productos/{productoId}",
+          "id": "consultarProductoPublico"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-10",
+      "casosUso": [
+        "CU-05"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/publico/carta/{codigoQr}",
+          "id": "consultarCartaPublica"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/publico/carta/{codigoQr}/productos/{productoId}",
+          "id": "consultarProductoPublico"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-11",
+      "casosUso": [
+        "CU-05"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/publico/carta/{codigoQr}",
+          "id": "consultarCartaPublica"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/publico/carta/{codigoQr}/productos/{productoId}",
+          "id": "consultarProductoPublico"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-12",
+      "casosUso": [
+        "CU-05"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/publico/carta/{codigoQr}",
+          "id": "consultarCartaPublica"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/publico/carta/{codigoQr}/productos/{productoId}",
+          "id": "consultarProductoPublico"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-13",
+      "casosUso": [
+        "CU-06"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/publico/carta/{codigoQr}/pedidos-temporales",
+          "id": "crearPedidoTemporal"
+        }
+      ],
+      "estadoS15": "CU-06: 201, 400, 500 probados; 404, 409, 422 sin disparador. No certifica todo el requisito.",
+      "pruebas": "test/contrato/cu06.test.js; test/carta-qr-unitario.test.js; test/mysql-unitario.test.js; smoke MySQL del pipeline. Evidencia parcial.",
+      "funcional": "No conforme (parcial)",
+      "fisica": "Parcial: ruta/controlador/servicio/repositorio MySQL; falta frontend QR de MF04.",
+      "accion": "La API recibe y normaliza ítems, opciones y observaciones; no existe la selección en una interfaz de carrito QR.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-14",
+      "casosUso": [
+        "CU-06"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/publico/carta/{codigoQr}/pedidos-temporales",
+          "id": "crearPedidoTemporal"
+        }
+      ],
+      "estadoS15": "CU-06: 201, 400, 500 probados; 404, 409, 422 sin disparador. No certifica todo el requisito.",
+      "pruebas": "test/contrato/cu06.test.js; test/carta-qr-unitario.test.js; test/mysql-unitario.test.js; smoke MySQL del pipeline. Evidencia parcial.",
+      "funcional": "No conforme (parcial)",
+      "fisica": "Parcial: ruta/controlador/servicio/repositorio MySQL; falta frontend QR de MF04.",
+      "accion": "El backend no implementa la modificación del carrito antes de confirmar; recibir ítems no verifica esa interacción.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAT-15",
+      "casosUso": [
+        "CU-06"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/publico/carta/{codigoQr}/pedidos-temporales",
+          "id": "crearPedidoTemporal"
+        }
+      ],
+      "estadoS15": "CU-06: 201, 400, 500 probados; 404, 409, 422 sin disparador. No certifica todo el requisito.",
+      "pruebas": "test/contrato/cu06.test.js; test/carta-qr-unitario.test.js; test/mysql-unitario.test.js; smoke MySQL del pipeline. Evidencia parcial.",
+      "funcional": "No conforme (parcial)",
+      "fisica": "Parcial: ruta/controlador/servicio/repositorio MySQL; falta frontend QR de MF04.",
+      "accion": "UUID, estado PENDIENTE, vigencia y persistencia verificados; falta el uso controlado de la referencia (consumo y rechazo por expiración).",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-01",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/mesas",
+          "id": "listarMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/mesas/{mesaId}/atenciones",
+          "id": "iniciarAtencion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-02",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/mesas",
+          "id": "listarMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/mesas/{mesaId}/atenciones",
+          "id": "iniciarAtencion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-03",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/mesas",
+          "id": "listarMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/mesas/{mesaId}/atenciones",
+          "id": "iniciarAtencion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-04",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/mesas",
+          "id": "listarMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/mesas/{mesaId}/atenciones",
+          "id": "iniciarAtencion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-05",
+      "casosUso": [
+        "CU-07",
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/mesas",
+          "id": "listarMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/mesas/{mesaId}/atenciones",
+          "id": "iniciarAtencion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "consultarPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "actualizarPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items",
+          "id": "agregarItemPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+          "id": "actualizarItemPedido"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-06",
+      "casosUso": [
+        "CU-07",
+        "CU-15"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/mesas",
+          "id": "listarMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/mesas/{mesaId}/atenciones",
+          "id": "iniciarAtencion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/precuentas",
+          "id": "generarPrecuenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/precuentas/{precuentaId}/impresiones",
+          "id": "imprimirPrecuenta"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-07",
+      "casosUso": [
+        "CU-13"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/agrupar",
+          "id": "agruparMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/separar-mesa",
+          "id": "separarMesa"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-08",
+      "casosUso": [
+        "CU-13"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/agrupar",
+          "id": "agruparMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/separar-mesa",
+          "id": "separarMesa"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-09",
+      "casosUso": [
+        "CU-12"
+      ],
+      "procesos": [
+        "DP-03",
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/traslados",
+          "id": "trasladarItems"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-MES-10",
+      "casosUso": [
+        "CU-07"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/mesas",
+          "id": "listarMesas"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/mesas/{mesaId}/atenciones",
+          "id": "iniciarAtencion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-01",
+      "casosUso": [
+        "CU-09"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos",
+          "id": "crearPedidoOficial"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-02",
+      "casosUso": [
+        "CU-08"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos-temporales/{referencia}",
+          "id": "recuperarPedidoTemporal"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos-temporales/{referencia}/validacion",
+          "id": "validarPedidoTemporal"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-03",
+      "casosUso": [
+        "CU-08"
+      ],
+      "procesos": [
+        "DP-01"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos-temporales/{referencia}",
+          "id": "recuperarPedidoTemporal"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos-temporales/{referencia}/validacion",
+          "id": "validarPedidoTemporal"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-04",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-01",
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "consultarPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "actualizarPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items",
+          "id": "agregarItemPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+          "id": "actualizarItemPedido"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-05",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "consultarPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "actualizarPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items",
+          "id": "agregarItemPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+          "id": "actualizarItemPedido"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-06",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "consultarPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "actualizarPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items",
+          "id": "agregarItemPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+          "id": "actualizarItemPedido"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-07",
+      "casosUso": [
+        "CU-29"
+      ],
+      "procesos": [
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/anulaciones",
+          "id": "anularPedidoOItem"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-08",
+      "casosUso": [
+        "CU-29"
+      ],
+      "procesos": [
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/anulaciones",
+          "id": "anularPedidoOItem"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-09",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "consultarPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "actualizarPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items",
+          "id": "agregarItemPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+          "id": "actualizarItemPedido"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-10",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "consultarPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "actualizarPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items",
+          "id": "agregarItemPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+          "id": "actualizarItemPedido"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-11",
+      "casosUso": [
+        "CU-08",
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-01",
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos-temporales/{referencia}",
+          "id": "recuperarPedidoTemporal"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos-temporales/{referencia}/validacion",
+          "id": "validarPedidoTemporal"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "consultarPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "actualizarPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items",
+          "id": "agregarItemPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+          "id": "actualizarItemPedido"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-12",
+      "casosUso": [
+        "CU-10"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "consultarPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}",
+          "id": "actualizarPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items",
+          "id": "agregarItemPedido"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+          "id": "actualizarItemPedido"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-PED-13",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-COM-01",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-COM-02",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-COM-03",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-COM-04",
+      "casosUso": [
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-COM-05",
+      "casosUso": [
+        "CU-11",
+        "CU-22"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/comandas/{comandaId}/reimpresiones",
+          "id": "reimprimirComanda"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/precuentas/{precuentaId}/impresiones",
+          "id": "imprimirPrecuenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/documentos/{documentoId}/reimpresiones",
+          "id": "reimprimirDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-COM-06",
+      "casosUso": [
+        "CU-29",
+        "CU-11"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/anulaciones",
+          "id": "anularPedidoOItem"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-01",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/caja/sesion-actual",
+          "id": "consultarCajaActual"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones",
+          "id": "abrirCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/movimientos",
+          "id": "registrarMovimientoCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/cierre",
+          "id": "cerrarCaja"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-02",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/caja/sesion-actual",
+          "id": "consultarCajaActual"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones",
+          "id": "abrirCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/movimientos",
+          "id": "registrarMovimientoCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/cierre",
+          "id": "cerrarCaja"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-03",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/caja/sesion-actual",
+          "id": "consultarCajaActual"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones",
+          "id": "abrirCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/movimientos",
+          "id": "registrarMovimientoCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/cierre",
+          "id": "cerrarCaja"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-04",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/caja/sesion-actual",
+          "id": "consultarCajaActual"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones",
+          "id": "abrirCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/movimientos",
+          "id": "registrarMovimientoCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/cierre",
+          "id": "cerrarCaja"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-05",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/caja/sesion-actual",
+          "id": "consultarCajaActual"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones",
+          "id": "abrirCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/movimientos",
+          "id": "registrarMovimientoCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/cierre",
+          "id": "cerrarCaja"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-06",
+      "casosUso": [
+        "CU-14"
+      ],
+      "procesos": [
+        "DP-05"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/caja/sesion-actual",
+          "id": "consultarCajaActual"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones",
+          "id": "abrirCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/movimientos",
+          "id": "registrarMovimientoCaja"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/cierre",
+          "id": "cerrarCaja"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-07",
+      "casosUso": [
+        "CU-15"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/precuentas",
+          "id": "generarPrecuenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/precuentas/{precuentaId}/impresiones",
+          "id": "imprimirPrecuenta"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-08",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "registrarPago"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "listarPagosAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-09",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "registrarPago"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "listarPagosAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-10",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "registrarPago"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "listarPagosAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-11",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "registrarPago"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "listarPagosAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-12",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "registrarPago"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "listarPagosAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-13",
+      "casosUso": [
+        "CU-16"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+          "id": "cerrarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "registrarPago"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+          "id": "listarPagosAtencion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-14",
+      "casosUso": [
+        "CU-18"
+      ],
+      "procesos": [
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pagos/{pagoId}/anulaciones",
+          "id": "anularPago"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CAJ-15",
+      "casosUso": [
+        "CU-18"
+      ],
+      "procesos": [
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pagos/{pagoId}/anulaciones",
+          "id": "anularPago"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-01",
+      "casosUso": [
+        "CU-19"
+      ],
+      "procesos": [
+        "DP-03"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/notas-venta",
+          "id": "emitirNotaVenta"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-02",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-03",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-04",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-05",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-06",
+      "casosUso": [
+        "CU-19",
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-03",
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/notas-venta",
+          "id": "emitirNotaVenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-07",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-08",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-09",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-10",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-11",
+      "casosUso": [
+        "CU-21"
+      ],
+      "procesos": [
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/documentos/{documentoId}/anulaciones",
+          "id": "anularDocumento"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-12",
+      "casosUso": [
+        "CU-20",
+        "CU-21"
+      ],
+      "procesos": [
+        "DP-04",
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/documentos/{documentoId}/anulaciones",
+          "id": "anularDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-DOC-13",
+      "casosUso": [
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-01",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/inventario/items",
+          "id": "listarInventario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/inventario/items/{itemId}",
+          "id": "actualizarInventarioItem"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/inventario/movimientos",
+          "id": "registrarMovimientoInventario"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-02",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/inventario/items",
+          "id": "listarInventario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/inventario/items/{itemId}",
+          "id": "actualizarInventarioItem"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/inventario/movimientos",
+          "id": "registrarMovimientoInventario"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-03",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/inventario/items",
+          "id": "listarInventario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/inventario/items/{itemId}",
+          "id": "actualizarInventarioItem"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/inventario/movimientos",
+          "id": "registrarMovimientoInventario"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-04",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/inventario/items",
+          "id": "listarInventario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/inventario/items/{itemId}",
+          "id": "actualizarInventarioItem"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/inventario/movimientos",
+          "id": "registrarMovimientoInventario"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-05",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/inventario/items",
+          "id": "listarInventario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/inventario/items/{itemId}",
+          "id": "actualizarInventarioItem"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/inventario/movimientos",
+          "id": "registrarMovimientoInventario"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-06",
+      "casosUso": [
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/inventario/items",
+          "id": "listarInventario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/inventario/items/{itemId}",
+          "id": "actualizarInventarioItem"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/inventario/movimientos",
+          "id": "registrarMovimientoInventario"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-07",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/proveedores",
+          "id": "listarProveedores"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/proveedores",
+          "id": "crearProveedor"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/proveedores/{proveedorId}",
+          "id": "actualizarProveedor"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/compras",
+          "id": "listarCompras"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras",
+          "id": "registrarCompra"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras/{compraId}/anulaciones",
+          "id": "anularCompra"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-08",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/proveedores",
+          "id": "listarProveedores"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/proveedores",
+          "id": "crearProveedor"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/proveedores/{proveedorId}",
+          "id": "actualizarProveedor"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/compras",
+          "id": "listarCompras"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras",
+          "id": "registrarCompra"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras/{compraId}/anulaciones",
+          "id": "anularCompra"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-09",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/proveedores",
+          "id": "listarProveedores"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/proveedores",
+          "id": "crearProveedor"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/proveedores/{proveedorId}",
+          "id": "actualizarProveedor"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/compras",
+          "id": "listarCompras"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras",
+          "id": "registrarCompra"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras/{compraId}/anulaciones",
+          "id": "anularCompra"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-10",
+      "casosUso": [
+        "CU-24",
+        "CU-23"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/inventario/items",
+          "id": "listarInventario"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/inventario/items/{itemId}",
+          "id": "actualizarInventarioItem"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/inventario/movimientos",
+          "id": "registrarMovimientoInventario"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/proveedores",
+          "id": "listarProveedores"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/proveedores",
+          "id": "crearProveedor"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/proveedores/{proveedorId}",
+          "id": "actualizarProveedor"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/compras",
+          "id": "listarCompras"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras",
+          "id": "registrarCompra"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras/{compraId}/anulaciones",
+          "id": "anularCompra"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-11",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/proveedores",
+          "id": "listarProveedores"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/proveedores",
+          "id": "crearProveedor"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/proveedores/{proveedorId}",
+          "id": "actualizarProveedor"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/compras",
+          "id": "listarCompras"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras",
+          "id": "registrarCompra"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras/{compraId}/anulaciones",
+          "id": "anularCompra"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-INV-12",
+      "casosUso": [
+        "CU-24"
+      ],
+      "procesos": [
+        "DP-06",
+        "DP-08"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/proveedores",
+          "id": "listarProveedores"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/proveedores",
+          "id": "crearProveedor"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/proveedores/{proveedorId}",
+          "id": "actualizarProveedor"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/compras",
+          "id": "listarCompras"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras",
+          "id": "registrarCompra"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/compras/{compraId}/anulaciones",
+          "id": "anularCompra"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-01",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/reportes",
+          "id": "consultarReporte"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-02",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/reportes",
+          "id": "consultarReporte"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-03",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/reportes",
+          "id": "consultarReporte"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-04",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/reportes",
+          "id": "consultarReporte"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-05",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/reportes",
+          "id": "consultarReporte"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-06",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/reportes",
+          "id": "consultarReporte"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-07",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/reportes",
+          "id": "consultarReporte"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-08",
+      "casosUso": [
+        "CU-25"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/reportes",
+          "id": "consultarReporte"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-09",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": [
+        "DP-05",
+        "DP-06",
+        "DP-07",
+        "DP-08",
+        "DP-09"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/auditoria",
+          "id": "consultarAuditoria"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-10",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/auditoria",
+          "id": "consultarAuditoria"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-11",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/auditoria",
+          "id": "consultarAuditoria"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-12",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/auditoria",
+          "id": "consultarAuditoria"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-REP-13",
+      "casosUso": [
+        "CU-26"
+      ],
+      "procesos": [],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/auditoria",
+          "id": "consultarAuditoria"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CON-01",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CON-02",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CON-03",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CON-04",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CON-05",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CON-06",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-CON-07",
+      "casosUso": [
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-IMP-01",
+      "casosUso": [
+        "CU-11",
+        "CU-15",
+        "CU-19",
+        "CU-20"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-03",
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/atenciones/{atencionId}",
+          "id": "consultarAtencion"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/precuentas",
+          "id": "generarPrecuenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/precuentas/{precuentaId}/impresiones",
+          "id": "imprimirPrecuenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/notas-venta",
+          "id": "emitirNotaVenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+          "id": "emitirComprobanteElectronico"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/documentos/{documentoId}",
+          "id": "consultarDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-IMP-02",
+      "casosUso": [
+        "CU-11",
+        "CU-27"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-07"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/configuracion",
+          "id": "consultarConfiguracion"
+        },
+        {
+          "metodo": "patch",
+          "ruta": "/api/v1/configuracion",
+          "id": "actualizarConfiguracion"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-IMP-03",
+      "casosUso": [
+        "CU-11",
+        "CU-22"
+      ],
+      "procesos": [
+        "DP-02"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "generarComandas"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+          "id": "listarComandasPedido"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/comandas/{comandaId}/reimpresiones",
+          "id": "reimprimirComanda"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/precuentas/{precuentaId}/impresiones",
+          "id": "imprimirPrecuenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/documentos/{documentoId}/reimpresiones",
+          "id": "reimprimirDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-IMP-04",
+      "casosUso": [
+        "CU-22"
+      ],
+      "procesos": [
+        "DP-02",
+        "DP-03",
+        "DP-04"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/comandas/{comandaId}/reimpresiones",
+          "id": "reimprimirComanda"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/precuentas/{precuentaId}/impresiones",
+          "id": "imprimirPrecuenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/documentos/{documentoId}/reimpresiones",
+          "id": "reimprimirDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    },
+    {
+      "requisito": "RF-IMP-05",
+      "casosUso": [
+        "CU-22",
+        "CU-26"
+      ],
+      "procesos": [
+        "DP-06"
+      ],
+      "operaciones": [
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/comandas/{comandaId}/reimpresiones",
+          "id": "reimprimirComanda"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/precuentas/{precuentaId}/impresiones",
+          "id": "imprimirPrecuenta"
+        },
+        {
+          "metodo": "post",
+          "ruta": "/api/v1/documentos/{documentoId}/reimpresiones",
+          "id": "reimprimirDocumento"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/auditoria",
+          "id": "consultarAuditoria"
+        },
+        {
+          "metodo": "get",
+          "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+          "id": "consultarTrabajoImpresion"
+        }
+      ],
+      "estadoS15": "Operaciones de diseño sin implementación funcional identificada en el inventario.",
+      "pruebas": "Sin prueba funcional del requisito. El inventario de código/contrato confirma la ausencia de su implementación.",
+      "funcional": "No conforme (sin implementación)",
+      "fisica": "No conforme: componentes físicos del requisito no implementados.",
+      "accion": "Desviación declarada respecto de la especificación completa. Implementar los componentes y casos asociados y aportar pruebas; no hay aprobación de exclusión del MVP.",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+
+> is-2026-nexo@1.0.0 test:contract
+> node --test test/contrato/*.test.js
+
+✔ CU06 contrato 201: esquema, valores y propiedades declaradas (265.537959ms)
+✔ CU06 contrato 201: no filtra propiedades adicionales del cliente (14.735907ms)
+✔ CU06 contrato 400: {} (8.895556ms)
+✔ CU06 contrato 400: {"items":[]} (7.446098ms)
+✔ CU06 contrato 400: {"items":[{"productoId":"11111111-1111-4111-8111-111111111111","cantidad":0}]} (6.487963ms)
+✔ CU06 contrato 400: {"items":[{"productoId":"invalido","cantidad":1}]} (5.133174ms)
+{"fecha":"2026-12-12T04:12:15.590Z","nivel":"error","evento":"solicitud_fallida","codigo":"ERROR_INTERNO"}
+✔ CU06 contrato 400: JSON mal formado (5.284164ms)
+{"fecha":"2026-12-12T04:12:15.595Z","nivel":"error","evento":"solicitud_fallida","codigo":"ERROR_INTERNO"}
+✔ CU06 contrato 500: escritura rechazada sin confirmar el pedido (4.841922ms)
+✔ validador contractual: detecta la ausencia de referencia requerida (233.278961ms)
+✔ validador contractual: rechaza campos no declarados aunque additionalProperties esté omitido (1.226633ms)
+✔ validador contractual: detecta cuerpos de error incompletos (1.847038ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 599.894961

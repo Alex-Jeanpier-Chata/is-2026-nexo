@@ -1,0 +1,3 @@
+{"fecha":"2026-12-12T04:12:49.455Z","nivel":"info","evento":"servidor_iniciado","puerto":3000}
+{"fecha":"2026-12-12T04:12:50.584Z","nivel":"info","evento":"apagado_iniciado"}
+{"fecha":"2026-12-12T04:12:50.585Z","nivel":"info","evento":"apagado_completado"}

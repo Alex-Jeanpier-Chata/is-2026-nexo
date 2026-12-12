@@ -1,0 +1,4 @@
+{"fecha":"2026-12-12T04:12:48.906Z","nivel":"info","evento":"esquema_disponible"}
+Dos configuraciones: HTTP 201; vencimientos separados aproximadamente dos minutos.
+Pedido conservado tras reinicio y leído desde otra instancia.
+Prueba de imagen completada: puertos, configuración, persistencia, logs y SIGTERM.
