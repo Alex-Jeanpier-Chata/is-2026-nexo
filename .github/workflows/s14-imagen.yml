@@ -1,0 +1,49 @@
+name: S14 - imagen y verificacion manual
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  imagen:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.11.1'
+          cache: npm
+      - name: Verificar suite
+        run: |
+          mkdir -p evidencias-imagen
+          npm ci
+          npm test | tee evidencias-imagen/pruebas.txt
+      - name: Construir y comprobar la imagen
+        env:
+          REPOSITORIO: ${{ github.repository }}
+        run: |
+          IMAGEN="ghcr.io/${REPOSITORIO,,}/hela-api:${GITHUB_SHA}"
+          echo "IMAGEN=$IMAGEN" >> "$GITHUB_ENV"
+          docker build --label "org.opencontainers.image.source=https://github.com/$REPOSITORIO" --label "org.opencontainers.image.revision=$GITHUB_SHA" -t "$IMAGEN" .
+          bash scripts/verificar-imagen.sh "$IMAGEN" | tee evidencias-imagen/humo.txt
+      - name: Publicar y comprobar descarga
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker push "$IMAGEN" | tee evidencias-imagen/publicacion.txt
+          docker pull "$IMAGEN"
+          docker inspect --format '{{index .RepoDigests 0}}' "$IMAGEN" | tee evidencias-imagen/digest.txt
+          printf 'Commit: %s\nImagen: %s\n' "$GITHUB_SHA" "$IMAGEN" >> "$GITHUB_STEP_SUMMARY"
+          cat evidencias-imagen/digest.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Conservar evidencias
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: s14-imagen-${{ github.sha }}
+          path: evidencias-imagen/
+          retention-days: 30
