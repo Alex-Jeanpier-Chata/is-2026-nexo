@@ -12,14 +12,16 @@ test('controlador: responde 201 con el pedido temporal creado', () => {
     }
   };
   const controlador = new Controlador(servicio);
+  let estado;
+  let cuerpo;
   const respuesta = {
-    status(estado) {
-      assert.equal(estado, 201);
+    status(valor) {
+      estado = valor;
       return this;
     },
-    json(cuerpo) {
-      assert.equal(cuerpo, pedidoTemporal);
-      return cuerpo;
+    json(valor) {
+      cuerpo = valor;
+      return valor;
     }
   };
 
@@ -27,7 +29,9 @@ test('controlador: responde 201 con el pedido temporal creado', () => {
     params: { codigoQr: 'QR-PRUEBA' },
     body: { items: [{ cantidad: 1 }] }
   }, respuesta, () => assert.fail('No debe propagar un error')),
-    pedidoTemporal);
+  pedidoTemporal);
+  assert.equal(estado, 201);
+  assert.equal(cuerpo, pedidoTemporal);
 });
 
 test('controlador: convierte un pedido inválido en respuesta 400', () => {
