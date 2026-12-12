@@ -1,0 +1,85 @@
+{
+  "destino": "Entorno efímero de verificación de GitHub Actions",
+  "ventana": {
+    "inicio": "2026-12-11T23:05:08-05:00",
+    "fin": "2026-12-12T04:14:25Z",
+    "segundos": 557,
+    "zona": "Instantes ISO 8601; equivalencia UTC explícita en README"
+  },
+  "criterio": "Solo la entrega base es normal. Las otras dos son preparación y reversión del ensayo, excluidas de frecuencia normal, tasa de fallos y restauración. Los PR no son despliegues.",
+  "frecuenciaDespliegue": {
+    "valor": "1 despliegue normal en la ventana",
+    "muestra": 1,
+    "segundosVentana": 557,
+    "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48928731364"
+  },
+  "leadTime": {
+    "segundos": 173,
+    "muestra": 1,
+    "desde": "2026-12-11T23:05:08-05:00",
+    "hasta": "2026-12-12T04:08:01Z",
+    "commit": "f23d754d239992729aa723f4224f2f2b935b983a",
+    "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48928731364"
+  },
+  "tasaFallos": {
+    "valor": "0 de 1 despliegue normal con fallo observado en smoke",
+    "muestra": 1,
+    "fallos": 0,
+    "limite": "Observación del runner; sin vigilancia de un servicio permanente."
+  },
+  "restauracion": {
+    "valor": "No calculable",
+    "muestra": 0,
+    "motivo": "No hubo incidentes reales observados; el ensayo de reversión no es un incidente.",
+    "accion": "Ante un incidente registrar detección y smoke verde de recuperación; no estimar ni usar cero segundos."
+  },
+  "integracion": {
+    "valor": "3 fusiones a develop dentro de la ventana",
+    "prs": [
+      69,
+      70,
+      71
+    ],
+    "muestra": 3,
+    "criterio": "Indicador de integración separado; no se rotula como frecuencia de despliegue."
+  },
+  "ensayo": {
+    "inicio": "2026-12-12T04:13:50Z",
+    "smokeVerde": "2026-12-12T04:14:25Z",
+    "segundosDespliegue": 35,
+    "imagenAnterior": "ghcr.io/alex-jeanpier-chata/is-2026-nexo/hela-api@sha256:2f774da9ef0e581792d0e5accd1b4cf4576044c858c6dad252a50831410293d4",
+    "imagenResultante": "ghcr.io/alex-jeanpier-chata/is-2026-nexo/hela-api@sha256:0ae9045b2657af655fa212ab570547c1430c7e059cd0325237d47f98adf687df",
+    "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+    "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388",
+    "datos": "Sin modificación de esquema; MySQL efímero por ejecución, sin restauración de una base productiva."
+  },
+  "ciTronco": {
+    "ejecuciones": 3,
+    "verdes": 3,
+    "rojas": 0,
+    "duracionesSegundos": [
+      171,
+      145,
+      150
+    ],
+    "medianaSegundos": 150,
+    "muestra": 3
+  },
+  "fuentes": [
+    {
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48928731364",
+      "commit": "f23d754d239992729aa723f4224f2f2b935b983a",
+      "smokeVerde": "2026-12-12T04:08:01Z"
+    },
+    {
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929057226",
+      "commit": "86fbaf3aa4e6767215804bd49916c3cb180bac3f",
+      "smokeVerde": "2026-12-12T04:11:03Z"
+    },
+    {
+      "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388",
+      "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+      "smokeVerde": "2026-12-12T04:14:25Z"
+    }
+  ]
+}

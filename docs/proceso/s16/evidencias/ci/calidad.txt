@@ -1,0 +1,17 @@
+
+> is-2026-nexo@1.0.0 quality
+> node scripts/calidad.js && jscpd --min-lines 5 --min-tokens 35 --reporters json,console --output evidencias-ci/duplicacion src/backend
+
+11 archivos; 39 funciones; 1 hallazgos cuantitativos.
+src/backend/errores.js:2 parametros=4 (objetivo 3). Express identifica middleware de errores por sus cuatro parámetros; requisito técnico, conservar la firma.
+[90mNo duplicates found.[39m
+[90m┌────────────┬────────────────┬─────────────┬──────────────┬──────────────┬──────────────────┬───────────────────┐[39m
+[90m│[39m[31m Format     [39m[90m│[39m[31m Files analyzed [39m[90m│[39m[31m Total lines [39m[90m│[39m[31m Total tokens [39m[90m│[39m[31m Clones found [39m[90m│[39m[31m Duplicated lines [39m[90m│[39m[31m Duplicated tokens [39m[90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m javascript [90m│[39m 11             [90m│[39m 342         [90m│[39m 1963         [90m│[39m 0            [90m│[39m 0 (0.00%)        [90m│[39m 0 (0.00%)         [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m [1mTotal:[22m     [90m│[39m 11             [90m│[39m 342         [90m│[39m 1963         [90m│[39m 0            [90m│[39m 0 (0.00%)        [90m│[39m 0 (0.00%)         [90m│[39m
+[90m└────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘[39m
+[90mFound 0 clones.[39m
+[32mJSON report saved to evidencias-ci/duplicacion/jscpd-report.json[39m
+[90mtime: 3.055ms[39m

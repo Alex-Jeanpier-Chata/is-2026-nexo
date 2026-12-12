@@ -14,9 +14,11 @@
     "matrix:contract": "node scripts/matriz-contrato.js",
     "test:unit": "node --test test/carta-qr-unitario.test.js test/configuracion-unitario.test.js test/eventos-unitario.test.js test/mysql-unitario.test.js test/vencimiento.test.js test/controlador-unitario.test.js",
     "db:migrate": "node scripts/migrar.js",
-    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/backend/modulos/**/*.js test/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/backend/**/*.js test/*.test.js test/contrato/*.test.js",
     "start": "node src/backend/servidor.js",
-    "dev": "node --watch src/backend/servidor.js"
+    "dev": "node --watch src/backend/servidor.js",
+    "quality": "node scripts/calidad.js && jscpd --min-lines 5 --min-tokens 35 --reporters json,console --output evidencias-ci/duplicacion src/backend",
+    "audit:configuration": "node scripts/auditar-configuracion.js"
   },
   "repository": {
     "type": "git",
@@ -36,7 +38,9 @@
   },
   "devDependencies": {
     "@apidevtools/swagger-parser": "13.1.0",
+    "acorn": "8.19.2",
     "ajv": "8.20.0",
-    "ajv-formats": "3.0.1"
+    "ajv-formats": "3.0.1",
+    "jscpd": "5.4.2"
   }
 }

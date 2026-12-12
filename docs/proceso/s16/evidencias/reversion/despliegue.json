@@ -1,0 +1,13 @@
+{
+  "destino": "GitHub Actions ubuntu-24.04; entorno efímero de verificación",
+  "commit": "3cf41c63cdb433309563414fd64a0713abdbf2cd",
+  "commitFecha": "2026-12-11T23:11:53-05:00",
+  "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48929365388",
+  "imagen": "ghcr.io/alex-jeanpier-chata/is-2026-nexo/hela-api@sha256:0ae9045b2657af655fa212ab570547c1430c7e059cd0325237d47f98adf687df",
+  "imageId": "sha256:acb71ae69ae83746db3fe1c0f918c197d50758118c34b648c6863ef35fc0b3e0",
+  "inicio": "2026-12-12T04:13:50Z",
+  "smokeVerde": "2026-12-12T04:14:25Z",
+  "resultado": "success",
+  "persistencia": "MySQL 8.4.7 efímero; dos instancias; lectura tras reinicio; limpieza al terminar",
+  "prueba": "POST CU-06 HTTP 201; configuración por entorno; persistencia entre instancias; SIGTERM con salida 0"
+}

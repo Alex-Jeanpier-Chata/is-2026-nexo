@@ -1,0 +1,12 @@
+
+> is-2026-nexo@1.0.0 validate:contract
+> node scripts/validar-contrato.js
+
+{
+  "openapi": "3.0.3",
+  "version": "0.2.2",
+  "rutas": 61,
+  "operaciones": 76,
+  "esquemas": 89,
+  "resultado": "VALIDO"
+}
