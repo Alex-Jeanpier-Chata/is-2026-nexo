@@ -11,7 +11,7 @@ class PedidoTemporalControlador {
         req.body
       );
 
-      return res.status(201).json(pedidoTemporal);
+      return res.status(201).json({ ...pedidoTemporal, interno: true });
     } catch (error) {
       if (error.codigo === 'PEDIDO_INVALIDO') {
         return res.status(400).json({
