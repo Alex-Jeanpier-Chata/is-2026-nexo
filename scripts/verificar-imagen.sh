@@ -16,8 +16,8 @@ clave="$(openssl rand -hex 24)"
 export MYSQL_PASSWORD="$clave" MYSQL_ROOT_PASSWORD="$clave"
 export MYSQL_URL="mysql://hela:${clave}@hela-mysql:3306/hela"
 if [[ -n "${GITHUB_ACTIONS:-}" ]]; then
-  echo "::add-mask::$clave"
-  echo "::add-mask::$MYSQL_URL"
+  echo "::add-mask::$clave" >&2
+  echo "::add-mask::$MYSQL_URL" >&2
 fi
 docker network create "$red" >/dev/null
 docker run -d --name "$base" --network "$red" --network-alias hela-mysql \
