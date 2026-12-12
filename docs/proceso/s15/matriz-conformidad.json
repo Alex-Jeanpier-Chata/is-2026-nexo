@@ -1,0 +1,1540 @@
+{
+  "version": "0.2.2",
+  "commit": "ae9844cc21174865734628d7cd6deaa4b16e5cd0",
+  "ejecucion": "https://github.com/Alex-Jeanpier-Chata/is-2026-nexo/actions/runs/48926151913",
+  "operaciones": 76,
+  "filas": [
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/autenticacion/sesiones",
+      "operationId": "iniciarSesion",
+      "casosUso": [
+        "CU-01"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/autenticacion/sesiones/renovar",
+      "operationId": "renovarSesion",
+      "casosUso": [
+        "CU-01"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "DELETE",
+      "ruta": "/api/v1/autenticacion/sesiones/actual",
+      "operationId": "cerrarSesion",
+      "casosUso": [
+        "CU-01"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "204",
+        "401"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/usuarios",
+      "operationId": "listarUsuarios",
+      "casosUso": [
+        "CU-02"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/usuarios",
+      "operationId": "crearUsuario",
+      "casosUso": [
+        "CU-02"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/usuarios/{usuarioId}",
+      "operationId": "actualizarUsuario",
+      "casosUso": [
+        "CU-02"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/roles",
+      "operationId": "listarRoles",
+      "casosUso": [
+        "CU-02"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/roles",
+      "operationId": "crearRol",
+      "casosUso": [
+        "CU-02"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/roles/{rolId}/permisos",
+      "operationId": "actualizarPermisosRol",
+      "casosUso": [
+        "CU-02"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/restaurante",
+      "operationId": "consultarRestaurante",
+      "casosUso": [
+        "CU-03"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/restaurante",
+      "operationId": "actualizarRestaurante",
+      "casosUso": [
+        "CU-03"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/sucursales",
+      "operationId": "listarSucursales",
+      "casosUso": [
+        "CU-03"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/sucursales",
+      "operationId": "crearSucursal",
+      "casosUso": [
+        "CU-03"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/sucursales/{sucursalId}",
+      "operationId": "actualizarSucursal",
+      "casosUso": [
+        "CU-03"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/categorias",
+      "operationId": "listarCategorias",
+      "casosUso": [
+        "CU-04"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/categorias",
+      "operationId": "crearCategoria",
+      "casosUso": [
+        "CU-04"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/categorias/{categoriaId}",
+      "operationId": "actualizarCategoria",
+      "casosUso": [
+        "CU-04"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/productos",
+      "operationId": "listarProductos",
+      "casosUso": [
+        "CU-04"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/productos",
+      "operationId": "crearProducto",
+      "casosUso": [
+        "CU-04"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/productos/{productoId}",
+      "operationId": "consultarProducto",
+      "casosUso": [
+        "CU-04"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/productos/{productoId}",
+      "operationId": "actualizarProducto",
+      "casosUso": [
+        "CU-04"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/publico/carta/{codigoQr}",
+      "operationId": "consultarCartaPublica",
+      "casosUso": [
+        "CU-05"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/publico/carta/{codigoQr}/productos/{productoId}",
+      "operationId": "consultarProductoPublico",
+      "casosUso": [
+        "CU-05"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/publico/carta/{codigoQr}/pedidos-temporales",
+      "operationId": "crearPedidoTemporal",
+      "casosUso": [
+        "CU-06"
+      ],
+      "estado": "Implementada; pruebas de contrato adjuntas",
+      "declarados": [
+        "201",
+        "400",
+        "404",
+        "409",
+        "422",
+        "500"
+      ],
+      "cubiertos": [
+        "201",
+        "400",
+        "500"
+      ],
+      "pruebas": "test/contrato/cu06.test.js",
+      "commit": "ae9844cc21174865734628d7cd6deaa4b16e5cd0",
+      "motivo": "404, 409 y 422 reservados en el contrato; sin disparadores definidos en el núcleo actual. La evidencia CI verifica los estados producibles."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/pedidos-temporales/{referencia}",
+      "operationId": "recuperarPedidoTemporal",
+      "casosUso": [
+        "CU-08"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/pedidos-temporales/{referencia}/validacion",
+      "operationId": "validarPedidoTemporal",
+      "casosUso": [
+        "CU-08"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/mesas",
+      "operationId": "listarMesas",
+      "casosUso": [
+        "CU-07"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/mesas/{mesaId}/atenciones",
+      "operationId": "iniciarAtencion",
+      "casosUso": [
+        "CU-07"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/atenciones/{atencionId}",
+      "operationId": "consultarAtencion",
+      "casosUso": [
+        "CU-07",
+        "CU-15"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/atenciones/{atencionId}/cierre",
+      "operationId": "cerrarAtencion",
+      "casosUso": [
+        "CU-07",
+        "CU-16"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/atenciones/agrupar",
+      "operationId": "agruparMesas",
+      "casosUso": [
+        "CU-13"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/atenciones/{atencionId}/separar-mesa",
+      "operationId": "separarMesa",
+      "casosUso": [
+        "CU-13"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/pedidos",
+      "operationId": "crearPedidoOficial",
+      "casosUso": [
+        "CU-09"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "409",
+        "422"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/pedidos/{pedidoId}",
+      "operationId": "consultarPedido",
+      "casosUso": [
+        "CU-10"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/pedidos/{pedidoId}",
+      "operationId": "actualizarPedido",
+      "casosUso": [
+        "CU-10"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/pedidos/{pedidoId}/items",
+      "operationId": "agregarItemPedido",
+      "casosUso": [
+        "CU-10"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/pedidos/{pedidoId}/items/{itemId}",
+      "operationId": "actualizarItemPedido",
+      "casosUso": [
+        "CU-10"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/pedidos/{pedidoId}/traslados",
+      "operationId": "trasladarItems",
+      "casosUso": [
+        "CU-12"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/pedidos/{pedidoId}/descuentos",
+      "operationId": "aplicarDescuento",
+      "casosUso": [
+        "CU-17"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/pedidos/{pedidoId}/anulaciones",
+      "operationId": "anularPedidoOItem",
+      "casosUso": [
+        "CU-29"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+      "operationId": "generarComandas",
+      "casosUso": [
+        "CU-11"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/pedidos/{pedidoId}/comandas",
+      "operationId": "listarComandasPedido",
+      "casosUso": [
+        "CU-11"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/comandas/{comandaId}/reimpresiones",
+      "operationId": "reimprimirComanda",
+      "casosUso": [
+        "CU-22"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/caja/sesion-actual",
+      "operationId": "consultarCajaActual",
+      "casosUso": [
+        "CU-14"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/caja/sesiones",
+      "operationId": "abrirCaja",
+      "casosUso": [
+        "CU-14"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/movimientos",
+      "operationId": "registrarMovimientoCaja",
+      "casosUso": [
+        "CU-14"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/caja/sesiones/{sesionCajaId}/cierre",
+      "operationId": "cerrarCaja",
+      "casosUso": [
+        "CU-14"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/atenciones/{atencionId}/precuentas",
+      "operationId": "generarPrecuenta",
+      "casosUso": [
+        "CU-15"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/precuentas/{precuentaId}/impresiones",
+      "operationId": "imprimirPrecuenta",
+      "casosUso": [
+        "CU-15",
+        "CU-22"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+      "operationId": "registrarPago",
+      "casosUso": [
+        "CU-16"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/atenciones/{atencionId}/pagos",
+      "operationId": "listarPagosAtencion",
+      "casosUso": [
+        "CU-16"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/pagos/{pagoId}/anulaciones",
+      "operationId": "anularPago",
+      "casosUso": [
+        "CU-18"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/atenciones/{atencionId}/notas-venta",
+      "operationId": "emitirNotaVenta",
+      "casosUso": [
+        "CU-19"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/atenciones/{atencionId}/comprobantes-electronicos",
+      "operationId": "emitirComprobanteElectronico",
+      "casosUso": [
+        "CU-20"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "502"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/documentos/{documentoId}",
+      "operationId": "consultarDocumento",
+      "casosUso": [
+        "CU-19",
+        "CU-20"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/documentos/{documentoId}/anulaciones",
+      "operationId": "anularDocumento",
+      "casosUso": [
+        "CU-21"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "502"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/documentos/{documentoId}/reimpresiones",
+      "operationId": "reimprimirDocumento",
+      "casosUso": [
+        "CU-22"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/inventario/items",
+      "operationId": "listarInventario",
+      "casosUso": [
+        "CU-23"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/inventario/items/{itemId}",
+      "operationId": "actualizarInventarioItem",
+      "casosUso": [
+        "CU-23"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/inventario/movimientos",
+      "operationId": "registrarMovimientoInventario",
+      "casosUso": [
+        "CU-23"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/proveedores",
+      "operationId": "listarProveedores",
+      "casosUso": [
+        "CU-24"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/proveedores",
+      "operationId": "crearProveedor",
+      "casosUso": [
+        "CU-24"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/proveedores/{proveedorId}",
+      "operationId": "actualizarProveedor",
+      "casosUso": [
+        "CU-24"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/compras",
+      "operationId": "listarCompras",
+      "casosUso": [
+        "CU-24"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/compras",
+      "operationId": "registrarCompra",
+      "casosUso": [
+        "CU-24"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/compras/{compraId}/anulaciones",
+      "operationId": "anularCompra",
+      "casosUso": [
+        "CU-24"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/reportes",
+      "operationId": "consultarReporte",
+      "casosUso": [
+        "CU-25"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/auditoria",
+      "operationId": "consultarAuditoria",
+      "casosUso": [
+        "CU-26"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/configuracion",
+      "operationId": "consultarConfiguracion",
+      "casosUso": [
+        "CU-27"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/configuracion",
+      "operationId": "actualizarConfiguracion",
+      "casosUso": [
+        "CU-27"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/saas/restaurantes",
+      "operationId": "listarRestaurantesSaaS",
+      "casosUso": [
+        "CU-28"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/saas/restaurantes",
+      "operationId": "crearRestauranteSaaS",
+      "casosUso": [
+        "CU-28"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+      "operationId": "consultarRestauranteSaaS",
+      "casosUso": [
+        "CU-28"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PATCH",
+      "ruta": "/api/v1/saas/restaurantes/{restauranteId}",
+      "operationId": "actualizarRestauranteSaaS",
+      "casosUso": [
+        "CU-28"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "PUT",
+      "ruta": "/api/v1/saas/restaurantes/{restauranteId}/modulos",
+      "operationId": "actualizarModulosSaaS",
+      "casosUso": [
+        "CU-28"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/impresion/trabajos/{trabajoId}",
+      "operationId": "consultarTrabajoImpresion",
+      "casosUso": [
+        "CU-11",
+        "CU-15",
+        "CU-20",
+        "CU-22"
+      ],
+      "estado": "Pendiente de auditoría de alcance S16",
+      "declarados": [
+        "200",
+        "401",
+        "403",
+        "404"
+      ],
+      "cubiertos": [],
+      "pruebas": "No hay implementación en el núcleo actual",
+      "commit": "—",
+      "motivo": "Operación declarada por el diseño; requiere decisión de alcance en la auditoría S16."
+    }
+  ]
+}
