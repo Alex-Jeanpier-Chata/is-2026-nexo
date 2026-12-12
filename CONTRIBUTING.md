@@ -291,3 +291,13 @@ Antes de integrar se comprueba `build-and-test` en verde sobre el contenido fina
 Quien integra la última línea base atiende un tronco rojo de inmediato; el equipo fija un objetivo de primera atención dentro de una hora de detectarlo y detiene nuevas integraciones hasta recuperar el verde. Una prueba inestable se investiga y registra con responsable y fecha; no se desactiva en silencio.
 
 El autor conserva salidas y trazabilidad; la custodia revisa decisiones de interfaz; el revisor contrasta cada requisito y el integrador verifica checks y aprobación. Fuente: guía S15, apartados 5 a 12; SWEBOK v4.0, KA 4 § 4.1; Forsgren et al. (2018), caps. 4 y 7.
+
+## 17. Entrega verificable y reversión (S16)
+
+La entrega normal se ejecuta exclusivamente en el pipeline tras un push integrado en `develop`. Los pull requests validan código, contrato, cobertura y calidad; no publican ni despliegan. La construcción produce una sola imagen, identificada por el SHA completo y comprobada con MySQL y HTTP. Publicación y destino reciben ese mismo artefacto, verifican su identidad y descargan por digest; no reconstruyen.
+
+El destino del curso es el entorno efímero de verificación de GitHub Actions, conforme a la contingencia de la guía S16. No representa un servicio alojado permanente. El flujo registra commit, image ID, digest, ejecución, timestamps y resultado de la prueba de humo. Solo el job de publicación dispone de `packages: write`; los demás reciben permisos de lectura necesarios. Las acciones se fijan por SHA, las dependencias por lockfile y los valores de credenciales quedan fuera de informes y artefactos. `GITHUB_TOKEN` es temporal; no se requieren secretos externos del destino.
+
+La reversión se tramita por un PR con `git revert` de un cambio compatible y vuelve a ejecutar el pipeline completo. Se registran las referencias antes y después y el intervalo hasta smoke verde. El ensayo usa un cambio inocuo sin migración de esquema; no cuenta como incidente ni como fallo de cambio. Ante una migración incompatible, se detiene la entrega y se define una compensación compatible antes de revertir.
+
+El reporte conserva todas las filas y el orden de la matriz heredada, separa conformidad funcional y física y enlaza el commit auditado y su ejecución. Una prueba parcial no certifica un requisito completo. Las métricas indican herramienta, criterio, ventana y muestra; la ausencia de incidentes no se convierte en un tiempo de recuperación de cero. La etiqueta de entrega identifica el corte verificado y no acredita por sí sola la implementación de todo el sistema.
